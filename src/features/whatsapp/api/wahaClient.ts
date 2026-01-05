@@ -1,0 +1,75 @@
+import { invoke } from "@tauri-apps/api/core"
+
+export interface WahaSession {
+  name: string
+  status: string
+}
+
+export interface WahaMessage {
+  id: string
+  from: string
+  to: string
+  body: string
+  timestamp: number
+  hasMedia: boolean
+  fromMe: boolean
+  _data?: any
+}
+
+export interface WahaContact {
+  id: string
+  pushname: string
+  verifiedName?: string
+  profilePicUrl?: string
+}
+
+export const wahaClient = {
+  getSessions: async (): Promise<WahaSession[]> => {
+    // Return mock since we manage it in Rust now
+    return [{ name: "default", status: "WORKING" }]
+  },
+
+  getChats: async (): Promise<any[]> => {
+    try {
+        return await invoke("waha_get_chats")
+    } catch (error) {
+        console.error("Error invoking get_chats:", error);
+        return []
+    }
+  },
+
+  getMessages: async (chatId: string, limit = 50): Promise<WahaMessage[]> => {
+    try {
+        return await invoke("waha_get_messages", { chatId, limit })
+    } catch (error) {
+        console.error("Error invoking get_messages:", error)
+        return []
+    }
+  },
+
+  sendMessage: async (chatId: string, text: string): Promise<any> => {
+    try {
+        return await invoke("waha_send_message", { chatId, content: text })
+    } catch (error) {
+        console.error("Error invoking send_message:", error)
+        throw error
+    }
+  },
+  
+  getContact: async (contactId: string): Promise<WahaContact | null> => {
+     return {
+         id: contactId,
+         pushname: contactId.split('@')[0],
+         profilePicUrl: await wahaClient.getProfilePic(contactId) || undefined
+     }
+  },
+  
+  getProfilePic: async (contactId: string): Promise<string | null> => {
+       try {
+          return await invoke("waha_get_profile_pic", { contactId })
+       } catch (error) {
+           return null
+       }
+  }
+}
+
