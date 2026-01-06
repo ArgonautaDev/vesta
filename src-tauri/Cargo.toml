@@ -24,7 +24,8 @@ log = "0.4"
 tauri = { version = "2.9.5", features = [] }
 tauri-plugin-log = "2"
 rusqlite = { version = "0.31.0", features = ["bundled-sqlcipher"] }
-reqwest = { version = "0.12.28", features = ["json"] }
+reqwest = { version = "0.12.28", default-features = false, features = ["json", "rustls-tls"] }
+openssl = { version = "0.10", features = ["vendored"] }
 chrono = { version = "0.4.42", features = ["serde"] }
 tauri-plugin-dialog = "2"
 axum = "0.7"
