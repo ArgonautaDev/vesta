@@ -1,10 +1,10 @@
 use crate::whatsapp::client;
 use std::time::Duration;
-use tauri::{AppHandle, Emitter, Manager};
+use tauri::{AppHandle, Emitter};
 use tokio::time::sleep;
 
 pub async fn start_monitoring(app: AppHandle) {
-    let mut last_max_timestamp: i64 = 0;
+    let mut last_max_timestamp: f64 = 0.0;
 
     // Initial delay to let things settle
     sleep(Duration::from_secs(2)).await;
@@ -14,12 +14,12 @@ pub async fn start_monitoring(app: AppHandle) {
         match client::get_chats().await {
             Ok(chats) => {
                 // Determine the latest activity timestamp
-                let current_max = chats.iter().filter_map(|c| c.timestamp).max().unwrap_or(0);
+                let current_max = chats.iter().filter_map(|c| c.timestamp).fold(0.0, f64::max); // Safe max for f64
 
                 // On first run (last_max = 0) or if new activity found
                 if current_max > last_max_timestamp {
                     // Only log if it's an update, not just initial
-                    if last_max_timestamp > 0 {
+                    if last_max_timestamp > 0.0 {
                         log::info!("New Waha activity detected. Emitting update.");
                     }
                     last_max_timestamp = current_max;

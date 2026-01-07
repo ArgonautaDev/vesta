@@ -1,0 +1,75 @@
+﻿2026-01-05T06:06:26.5901559Z ##[group]Run actions/checkout@v4
+2026-01-05T06:06:26.5903378Z with:
+2026-01-05T06:06:26.5904064Z   repository: ArgonautaDev/vesta
+2026-01-05T06:06:26.5905256Z   token: ***
+2026-01-05T06:06:26.5905873Z   ssh-strict: true
+2026-01-05T06:06:26.5906496Z   ssh-user: git
+2026-01-05T06:06:26.5907149Z   persist-credentials: true
+2026-01-05T06:06:26.5907868Z   clean: true
+2026-01-05T06:06:26.5908508Z   sparse-checkout-cone-mode: true
+2026-01-05T06:06:26.5909285Z   fetch-depth: 1
+2026-01-05T06:06:26.5909898Z   fetch-tags: false
+2026-01-05T06:06:26.5910543Z   show-progress: true
+2026-01-05T06:06:26.5911181Z   lfs: false
+2026-01-05T06:06:26.5911764Z   submodules: false
+2026-01-05T06:06:26.5912436Z   set-safe-directory: true
+2026-01-05T06:06:26.5913404Z ##[endgroup]
+2026-01-05T06:06:26.7677170Z Syncing repository: ArgonautaDev/vesta
+2026-01-05T06:06:26.7679816Z ##[group]Getting Git version info
+2026-01-05T06:06:26.7680746Z Working directory is 'D:\a\vesta\vesta'
+2026-01-05T06:06:26.8583456Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-01-05T06:06:27.0390685Z git version 2.52.0.windows.1
+2026-01-05T06:06:27.0446684Z ##[endgroup]
+2026-01-05T06:06:27.0468082Z Temporarily overriding HOME='D:\a\_temp\af3ed207-e7f5-4560-a7b0-fad189ed8ac9' before making global git config changes
+2026-01-05T06:06:27.0470227Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-05T06:06:27.0479393Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\vesta\vesta
+2026-01-05T06:06:27.0789836Z Deleting the contents of 'D:\a\vesta\vesta'
+2026-01-05T06:06:27.0797194Z ##[group]Initializing the repository
+2026-01-05T06:06:27.0806858Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\vesta\vesta
+2026-01-05T06:06:27.1266137Z Initialized empty Git repository in D:/a/vesta/vesta/.git/
+2026-01-05T06:06:27.1313699Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/ArgonautaDev/vesta
+2026-01-05T06:06:27.1632831Z ##[endgroup]
+2026-01-05T06:06:27.1634145Z ##[group]Disabling automatic garbage collection
+2026-01-05T06:06:27.1642763Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-01-05T06:06:27.1955330Z ##[endgroup]
+2026-01-05T06:06:27.1956501Z ##[group]Setting up auth
+2026-01-05T06:06:27.1969953Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-01-05T06:06:27.2323868Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-01-05T06:06:28.1581493Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-05T06:06:28.1911647Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-01-05T06:06:28.7655640Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-05T06:06:28.7997448Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-01-05T06:06:29.3902339Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-01-05T06:06:29.4237587Z ##[endgroup]
+2026-01-05T06:06:29.4238129Z ##[group]Fetching the repository
+2026-01-05T06:06:29.4251430Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +82204812d3d57ad1299c075d1c30cd293685fb85:refs/tags/v1.5.1
+2026-01-05T06:06:30.0457529Z From https://github.com/ArgonautaDev/vesta
+2026-01-05T06:06:30.0458338Z  * [new ref]         82204812d3d57ad1299c075d1c30cd293685fb85 -> v1.5.1
+2026-01-05T06:06:30.0658451Z ##[endgroup]
+2026-01-05T06:06:30.0659099Z ##[group]Determining the checkout info
+2026-01-05T06:06:30.0660868Z ##[endgroup]
+2026-01-05T06:06:30.0673557Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-01-05T06:06:30.1046767Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-01-05T06:06:30.1372314Z ##[group]Checking out the ref
+2026-01-05T06:06:30.1383844Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force refs/tags/v1.5.1
+2026-01-05T06:06:30.2360305Z Note: switching to 'refs/tags/v1.5.1'.
+2026-01-05T06:06:30.2360790Z 
+2026-01-05T06:06:30.2361118Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-01-05T06:06:30.2361995Z changes and commit them, and you can discard any commits you make in this
+2026-01-05T06:06:30.2362866Z state without impacting any branches by switching back to a branch.
+2026-01-05T06:06:30.2363206Z 
+2026-01-05T06:06:30.2363500Z If you want to create a new branch to retain commits you create, you may
+2026-01-05T06:06:30.2364130Z do so (now or later) by using -c with the switch command. Example:
+2026-01-05T06:06:30.2364524Z 
+2026-01-05T06:06:30.2364664Z   git switch -c <new-branch-name>
+2026-01-05T06:06:30.2364919Z 
+2026-01-05T06:06:30.2365067Z Or undo this operation with:
+2026-01-05T06:06:30.2365336Z 
+2026-01-05T06:06:30.2365449Z   git switch -
+2026-01-05T06:06:30.2365646Z 
+2026-01-05T06:06:30.2365959Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-01-05T06:06:30.2366389Z 
+2026-01-05T06:06:30.2366701Z HEAD is now at 8220481 fix: rename invalid dir and fix android build command
+2026-01-05T06:06:30.2402659Z ##[endgroup]
+2026-01-05T06:06:30.2748367Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-01-05T06:06:30.3042487Z 82204812d3d57ad1299c075d1c30cd293685fb85

@@ -6,7 +6,12 @@ use rusqlite::{params, Connection, OptionalExtension};
 use std::path::PathBuf;
 use tauri::{AppHandle, Emitter};
 
-pub async fn process_webhook(db_path: PathBuf, app_handle: AppHandle, payload: WebhookPayload) {
+pub async fn process_webhook(
+    db_path: PathBuf,
+    key: String,
+    app_handle: AppHandle,
+    payload: WebhookPayload,
+) {
     let msg = payload.payload;
     if msg.from.contains("status") {
         return;
@@ -35,7 +40,7 @@ pub async fn process_webhook(db_path: PathBuf, app_handle: AppHandle, payload: W
         location.is_some()
     );
 
-    let conn = match Connection::open(&db_path) {
+    let conn = match crate::db::open_connection(&db_path, &key) {
         Ok(c) => c,
         Err(e) => {
             log::error!("❌ Failed to open DB: {}", e);
@@ -92,13 +97,13 @@ pub async fn process_webhook(db_path: PathBuf, app_handle: AppHandle, payload: W
         "AWAITING_PAYMENT" => handle_payment(&conn, &sender, has_media, &text),
         "CHECK_STATUS" => handle_status(&conn, &sender),
         "SURVEY" => handle_survey(&conn, &sender, &text),
-        _ => handle_ai(&db_path, &sender, &text, &mut session).await,
+        _ => handle_ai(&db_path, &key, &sender, &text, &mut session).await,
     };
 
     // AI FALLBACK CHECK
     let (response_text, next_step) = if let Some(ref step) = logic_result.1 {
         if step == "TRY_AI" {
-            handle_ai(&db_path, &sender, &text, &mut session).await
+            handle_ai(&db_path, &key, &sender, &text, &mut session).await
         } else {
             logic_result
         }
@@ -729,6 +734,7 @@ fn handle_survey(conn: &Connection, sender: &str, text: &str) -> (Option<String>
 
 async fn handle_ai(
     db_path: &PathBuf,
+    key: &str,
     sender: &str,
     text: &str,
     session: &mut WhatsAppSession,
@@ -742,7 +748,7 @@ async fn handle_ai(
         );
     }
 
-    let conn = match Connection::open(db_path) {
+    let conn = match crate::db::open_connection(db_path, key) {
         Ok(c) => c,
         Err(_) => return (Some("⚠️ Error interno de base de datos.".to_string()), None),
     };

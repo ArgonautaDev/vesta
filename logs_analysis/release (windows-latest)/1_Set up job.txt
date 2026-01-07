@@ -1,0 +1,32 @@
+﻿2026-01-05T06:06:24.8983550Z Current runner version: '2.330.0'
+2026-01-05T06:06:24.9029694Z ##[group]Runner Image Provisioner
+2026-01-05T06:06:24.9030578Z Hosted Compute Agent
+2026-01-05T06:06:24.9031103Z Version: 20251211.462
+2026-01-05T06:06:24.9031665Z Commit: 6cbad8c2bb55d58165063d031ccabf57e2d2db61
+2026-01-05T06:06:24.9032541Z Build Date: 2025-12-11T16:28:49Z
+2026-01-05T06:06:24.9033157Z Worker ID: {7568eab3-a1c3-4361-b4d2-080add577b8f}
+2026-01-05T06:06:24.9033882Z ##[endgroup]
+2026-01-05T06:06:24.9034360Z ##[group]Operating System
+2026-01-05T06:06:24.9035129Z Microsoft Windows Server 2025
+2026-01-05T06:06:24.9035651Z 10.0.26100
+2026-01-05T06:06:24.9036069Z Datacenter
+2026-01-05T06:06:24.9036511Z ##[endgroup]
+2026-01-05T06:06:24.9036932Z ##[group]Runner Image
+2026-01-05T06:06:24.9037460Z Image: windows-2025
+2026-01-05T06:06:24.9037904Z Version: 20251216.149.1
+2026-01-05T06:06:24.9038878Z Included Software: https://github.com/actions/runner-images/blob/win25/20251216.149/images/windows/Windows2025-Readme.md
+2026-01-05T06:06:24.9040781Z Image Release: https://github.com/actions/runner-images/releases/tag/win25%2F20251216.149
+2026-01-05T06:06:24.9041602Z ##[endgroup]
+2026-01-05T06:06:24.9042572Z ##[group]GITHUB_TOKEN Permissions
+2026-01-05T06:06:24.9044418Z Contents: write
+2026-01-05T06:06:24.9044953Z Metadata: read
+2026-01-05T06:06:24.9045432Z ##[endgroup]
+2026-01-05T06:06:24.9047615Z Secret source: Actions
+2026-01-05T06:06:24.9048282Z Prepare workflow directory
+2026-01-05T06:06:24.9426608Z Prepare all required actions
+2026-01-05T06:06:24.9467837Z Getting action download info
+2026-01-05T06:06:25.2197816Z Download action repository 'actions/checkout@v4' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+2026-01-05T06:06:25.3452504Z Download action repository 'oven-sh/setup-bun@v1' (SHA:f4d14e03ff726c06358e5557344e1da148b56cf7)
+2026-01-05T06:06:25.7236471Z Download action repository 'dtolnay/rust-toolchain@stable' (SHA:4be9e76fd7c4901c61fb841f559994984270fce7)
+2026-01-05T06:06:25.9301261Z Download action repository 'tauri-apps/tauri-action@v0' (SHA:73fb865345c54760d875b94642314f8c0c894afa)
+2026-01-05T06:06:26.4610480Z Complete job name: release (windows-latest)

@@ -4,13 +4,17 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(1 0 0);
+  /* Vesta Earth Theme - Light Mode (Inverted Logic or just default to dark for now?) 
+     For now, we map the solicited palette to the variables, assuming dark mode primary. 
+     If we need a true light mode, we'd invert these. But 'Vesta' seems dark-first.
+  */
+  --background: oklch(0.985 0 0); /* Keep light for light mode if needed */
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
+  --primary: oklch(0.67 0.18 55); /* #ed7508 approx */
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
@@ -22,12 +26,7 @@
   --destructive-foreground: oklch(0.577 0.245 27.325);
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
+  --ring: oklch(0.67 0.18 55);
   --radius: 0.625rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
@@ -40,43 +39,64 @@
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  /* 
+     Palette:
+     Dark Brown (Background): #210909 -> oklch(0.15 0.04 20) approx
+     Rust (Secondary/Border): #a94517 -> oklch(0.45 0.15 45) approx
+     Orange (Primary): #ed7508 -> oklch(0.65 0.22 65) approx
+     Beige (Text/Foreground): #efd9bf -> oklch(0.90 0.05 85) approx
+  */
+  --background: #210909;
+  --foreground: #efd9bf;
+
+  --card: #280d0d; /* Slightly lighter/different than bg for elevation, or same */
+  --card-foreground: #efd9bf;
+
+  --popover: #210909;
+  --popover-foreground: #efd9bf;
+
+  --primary: #ed7508;
+  --primary-foreground: #ffffff; /* White text on orange looks good */
+
+  --secondary: #a94517;
+  --secondary-foreground: #efd9bf;
+
+  --muted: #3a1515; /* Muted brown */
+  --muted-foreground: #d4b8aa; /* Muted beige */
+
+  --accent: #a94517; /* Rust for hovers */
+  --accent-foreground: #ffffff;
+
   --destructive: oklch(0.396 0.141 25.723);
   --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+
+  --border: #a94517; /* Rust borders */
+  --input: #2a0b0b;
+  --ring: #ed7508;
+
+  --chart-1: #ed7508;
+  --chart-2: #a94517;
+  --chart-3: #efd9bf;
+  --chart-4: #d4b8aa;
+  --chart-5: #6d2e1c;
+
+  --sidebar: #210909;
+  --sidebar-foreground: #efd9bf;
+  --sidebar-primary: #ed7508;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #a94517;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #a94517;
+  --sidebar-ring: #ed7508;
 }
 
 @theme inline {
-  --font-sans: "Geist", "Geist Fallback";
-  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  /* Native Apple/System Fonts */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -121,5 +141,27 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: 16px; /* Explicit base size */
+  }
+
+  /* Force headers to be readable */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply tracking-tight font-bold text-foreground;
+  }
+
+  /* Inputs readable */
+  input,
+  textarea,
+  select,
+  button {
+    font-size: 14px !important;
   }
 }

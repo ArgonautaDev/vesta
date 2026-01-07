@@ -1,0 +1,860 @@
+﻿2026-01-05T06:06:40.0948550Z ##[group]Run tauri-apps/tauri-action@v0
+2026-01-05T06:06:40.0948890Z with:
+2026-01-05T06:06:40.0949020Z   tagName: v1.5.1
+2026-01-05T06:06:40.0949180Z   releaseName: App v__VERSION__
+2026-01-05T06:06:40.0949460Z   releaseBody: See the assets to download this version and install.
+2026-01-05T06:06:40.0949700Z   releaseDraft: true
+2026-01-05T06:06:40.0949840Z   prerelease: false
+2026-01-05T06:06:40.0949990Z   args: --target aarch64-apple-darwin
+2026-01-05T06:06:40.0950280Z   projectPath: .
+2026-01-05T06:06:40.0950470Z   includeDebug: false
+2026-01-05T06:06:40.0950680Z   includeRelease: true
+2026-01-05T06:06:40.0950920Z   includeUpdaterJson: true
+2026-01-05T06:06:40.0951170Z   updaterJsonKeepUniversal: false
+2026-01-05T06:06:40.0951470Z   isGitea: false
+2026-01-05T06:06:40.0951640Z   uploadPlainBinary: false
+2026-01-05T06:06:40.0951800Z   generateReleaseNotes: false
+2026-01-05T06:06:40.0951950Z env:
+2026-01-05T06:06:40.0952080Z   CARGO_HOME: /Users/runner/.cargo
+2026-01-05T06:06:40.0952230Z   CARGO_INCREMENTAL: 0
+2026-01-05T06:06:40.0952470Z   CARGO_TERM_COLOR: always
+2026-01-05T06:06:40.0954220Z   GITHUB_TOKEN: ***
+2026-01-05T06:06:40.0954370Z ##[endgroup]
+2026-01-05T06:06:40.4538020Z running bun [ 'tauri', 'build', '--target', 'aarch64-apple-darwin' ]
+2026-01-05T06:06:40.7205410Z         Info Looking up installed tauri packages to check mismatched versions...
+2026-01-05T06:06:41.7673450Z      Running beforeBuildCommand `bun run build`
+2026-01-05T06:06:41.7979020Z $ next build
+2026-01-05T06:06:42.6175470Z [33m[1m⚠[22m[39m No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+2026-01-05T06:06:42.6343720Z [35m[1mAttention[22m[39m: Next.js now collects completely anonymous telemetry regarding usage.
+2026-01-05T06:06:42.6344950Z This information is used to shape Next.js' roadmap and prioritize features.
+2026-01-05T06:06:42.6345710Z You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+2026-01-05T06:06:42.6346600Z [36mhttps://nextjs.org/telemetry[39m
+2026-01-05T06:06:42.6347120Z 
+2026-01-05T06:06:42.6534090Z [1m[38;2;173;127;168m▲ Next.js 16.1.1[39m[22m (Turbopack)
+2026-01-05T06:06:42.6641350Z 
+2026-01-05T06:06:42.7063270Z [37m[1m [22m[39m Creating an optimized production build ...
+2026-01-05T06:06:51.5679470Z [32m[1m✓[22m[39m Compiled successfully in 8.5s
+2026-01-05T06:06:51.6023620Z [37m[1m [22m[39m Running TypeScript ...
+2026-01-05T06:06:58.5025350Z [37m[1m [22m[39m Collecting page data using 2 workers ...
+2026-01-05T06:06:58.9934140Z [37m[1m [22m[39m Generating static pages using 2 workers (0/12) ...
+2026-01-05T06:06:59.2434880Z [37m[1m [22m[39m Generating static pages using 2 workers (3/12) 
+2026-01-05T06:06:59.2435490Z [37m[1m [22m[39m Generating static pages using 2 workers (6/12) 
+2026-01-05T06:06:59.3108490Z The width(-1) and height(-1) of chart should be greater than 0,
+2026-01-05T06:06:59.3190390Z        please check the style of container, or the props width(100%) and height(100%),
+2026-01-05T06:06:59.3192750Z        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+2026-01-05T06:06:59.3193240Z        height and width.
+2026-01-05T06:06:59.3469510Z [37m[1m [22m[39m Generating static pages using 2 workers (9/12) 
+2026-01-05T06:06:59.3473280Z [32m[1m✓[22m[39m Generating static pages using 2 workers (12/12) in 354.5ms
+2026-01-05T06:06:59.3516510Z [37m[1m [22m[39m Finalizing page optimization ...
+2026-01-05T06:06:59.5513550Z 
+2026-01-05T06:06:59.5628360Z [4mRoute (app)[24m
+2026-01-05T06:06:59.5730240Z ┌ ○ /
+2026-01-05T06:06:59.5843360Z ├ ○ /_not-found
+2026-01-05T06:06:59.5946430Z ├ ○ /cierre
+2026-01-05T06:06:59.6049910Z ├ ○ /clients
+2026-01-05T06:06:59.6151980Z ├ ○ /costing
+2026-01-05T06:06:59.6254100Z ├ ○ /finance
+2026-01-05T06:06:59.6355590Z ├ ○ /inventory
+2026-01-05T06:06:59.6483880Z ├ ○ /orders
+2026-01-05T06:06:59.6586680Z ├ ○ /production
+2026-01-05T06:06:59.6689390Z └ ○ /settings
+2026-01-05T06:06:59.6793090Z 
+2026-01-05T06:06:59.6893640Z 
+2026-01-05T06:06:59.6995130Z ○  (Static)  prerendered as static content
+2026-01-05T06:06:59.7096630Z 
+2026-01-05T06:07:01.0158660Z [1m[92m    Updating[0m crates.io index
+2026-01-05T06:07:03.3779880Z [1m[92m Downloading[0m crates ...
+2026-01-05T06:07:03.4882050Z [1m[92m  Downloaded[0m ahash v0.8.12
+2026-01-05T06:07:03.5052220Z [1m[92m  Downloaded[0m rand_chacha v0.3.1
+2026-01-05T06:07:03.5092250Z [1m[92m  Downloaded[0m proc-macro-crate v3.4.0
+2026-01-05T06:07:03.5185120Z [1m[92m  Downloaded[0m same-file v1.0.6
+2026-01-05T06:07:03.5301530Z [1m[92m  Downloaded[0m ptr_meta_derive v0.1.4
+2026-01-05T06:07:03.5353090Z [1m[92m  Downloaded[0m serde_urlencoded v0.7.1
+2026-01-05T06:07:03.5482230Z [1m[92m  Downloaded[0m rand_core v0.5.1
+2026-01-05T06:07:03.5592450Z [1m[92m  Downloaded[0m rand_core v0.6.4
+2026-01-05T06:07:03.5630850Z [1m[92m  Downloaded[0m ref-cast v1.0.25
+2026-01-05T06:07:03.6160510Z [1m[92m  Downloaded[0m unic-common v0.9.0
+2026-01-05T06:07:03.6535280Z [1m[92m  Downloaded[0m thiserror-impl v2.0.17
+2026-01-05T06:07:03.6796580Z [1m[92m  Downloaded[0m utf8-width v0.1.8
+2026-01-05T06:07:03.7259130Z [1m[92m  Downloaded[0m http-body v1.0.1
+2026-01-05T06:07:03.7779820Z [1m[92m  Downloaded[0m urlpattern v0.3.0
+2026-01-05T06:07:03.7929340Z [1m[92m  Downloaded[0m objc2-io-surface v0.3.2
+2026-01-05T06:07:03.8026120Z [1m[92m  Downloaded[0m version_check v0.9.5
+2026-01-05T06:07:03.8128110Z [1m[92m  Downloaded[0m native-tls v0.2.14
+2026-01-05T06:07:03.8239370Z [1m[92m  Downloaded[0m new_debug_unreachable v1.0.6
+2026-01-05T06:07:03.8298720Z [1m[92m  Downloaded[0m ipnet v2.11.0
+2026-01-05T06:07:03.8365390Z [1m[92m  Downloaded[0m matchit v0.7.3
+2026-01-05T06:07:03.8425290Z [1m[92m  Downloaded[0m walkdir v2.5.0
+2026-01-05T06:07:03.8487640Z [1m[92m  Downloaded[0m muda v0.17.1
+2026-01-05T06:07:03.8628970Z [1m[92m  Downloaded[0m memchr v2.7.6
+2026-01-05T06:07:03.9152800Z [1m[92m  Downloaded[0m indexmap v2.12.1
+2026-01-05T06:07:03.9238230Z [1m[92m  Downloaded[0m idna v1.1.0
+2026-01-05T06:07:03.9344070Z [1m[92m  Downloaded[0m icu_properties_data v2.1.2
+2026-01-05T06:07:03.9637810Z [1m[92m  Downloaded[0m winnow v0.7.14
+2026-01-05T06:07:04.0277450Z [1m[92m  Downloaded[0m tokio v1.48.0
+2026-01-05T06:07:04.2057090Z [1m[92m  Downloaded[0m vcpkg v0.2.15
+2026-01-05T06:07:04.4490900Z [1m[92m  Downloaded[0m hyper-util v0.1.19
+2026-01-05T06:07:04.4617710Z [1m[92m  Downloaded[0m value-bag v1.12.0
+2026-01-05T06:07:04.4678570Z [1m[92m  Downloaded[0m toml_edit v0.23.10+spec-1.0.0
+2026-01-05T06:07:04.4759120Z [1m[92m  Downloaded[0m mio v1.1.1
+2026-01-05T06:07:04.4906080Z [1m[92m  Downloaded[0m icu_provider v2.1.1
+2026-01-05T06:07:04.5160170Z [1m[92m  Downloaded[0m writeable v0.6.2
+2026-01-05T06:07:04.5396450Z [1m[92m  Downloaded[0m utf8_iter v1.0.4
+2026-01-05T06:07:04.5430260Z [1m[92m  Downloaded[0m tower v0.5.2
+2026-01-05T06:07:04.5636880Z [1m[92m  Downloaded[0m toml_writer v1.0.6+spec-1.1.0
+2026-01-05T06:07:04.5675810Z [1m[92m  Downloaded[0m tokio-rustls v0.26.4
+2026-01-05T06:07:04.5714840Z [1m[92m  Downloaded[0m tinyvec_macros v0.1.1
+2026-01-05T06:07:04.5745730Z [1m[92m  Downloaded[0m tempfile v3.24.0
+2026-01-05T06:07:04.6161570Z [1m[92m  Downloaded[0m markup5ever v0.14.1
+2026-01-05T06:07:04.6197770Z [1m[92m  Downloaded[0m libc v0.2.178
+2026-01-05T06:07:04.7474840Z [1m[92m  Downloaded[0m icu_properties v2.1.2
+2026-01-05T06:07:04.7533150Z [1m[92m  Downloaded[0m hyper-tls v0.6.0
+2026-01-05T06:07:04.7579000Z [1m[92m  Downloaded[0m infer v0.19.0
+2026-01-05T06:07:04.7630980Z [1m[92m  Downloaded[0m toml_parser v1.0.6+spec-1.1.0
+2026-01-05T06:07:04.8006880Z [1m[92m  Downloaded[0m tokio-util v0.7.17
+2026-01-05T06:07:04.8192360Z [1m[92m  Downloaded[0m tokio-native-tls v0.3.1
+2026-01-05T06:07:04.8266300Z [1m[92m  Downloaded[0m tauri-winres v0.3.5
+2026-01-05T06:07:04.8290340Z [1m[92m  Downloaded[0m tauri-utils v2.8.1
+2026-01-05T06:07:04.8492050Z [1m[92m  Downloaded[0m match_token v0.1.0
+2026-01-05T06:07:04.8512970Z [1m[92m  Downloaded[0m mac v0.1.1
+2026-01-05T06:07:04.8548940Z [1m[92m  Downloaded[0m log v0.4.29
+2026-01-05T06:07:04.8644480Z [1m[92m  Downloaded[0m litemap v0.8.1
+2026-01-05T06:07:04.9072580Z [1m[92m  Downloaded[0m idna_adapter v1.2.1
+2026-01-05T06:07:04.9112660Z [1m[92m  Downloaded[0m ident_case v1.0.1
+2026-01-05T06:07:04.9135750Z [1m[92m  Downloaded[0m icu_normalizer v2.1.1
+2026-01-05T06:07:04.9234450Z [1m[92m  Downloaded[0m icu_locale_core v2.1.1
+2026-01-05T06:07:04.9532040Z [1m[92m  Downloaded[0m icu_collections v2.1.1
+2026-01-05T06:07:04.9808270Z [1m[92m  Downloaded[0m want v0.3.1
+2026-01-05T06:07:04.9848930Z [1m[92m  Downloaded[0m uuid v1.19.0
+2026-01-05T06:07:05.0352120Z [1m[92m  Downloaded[0m tinystr v0.8.2
+2026-01-05T06:07:05.0401620Z [1m[92m  Downloaded[0m plist v1.8.0
+2026-01-05T06:07:05.0503470Z [1m[92m  Downloaded[0m pkg-config v0.3.32
+2026-01-05T06:07:05.0528080Z [1m[92m  Downloaded[0m miniz_oxide v0.8.9
+2026-01-05T06:07:05.0639730Z [1m[92m  Downloaded[0m mime v0.3.17
+2026-01-05T06:07:05.0700210Z [1m[92m  Downloaded[0m matches v0.1.10
+2026-01-05T06:07:05.0755050Z [1m[92m  Downloaded[0m nodrop v0.1.14
+2026-01-05T06:07:05.0758320Z [1m[92m  Downloaded[0m window-vibrancy v0.6.0
+2026-01-05T06:07:05.0940590Z [1m[92m  Downloaded[0m lock_api v0.4.14
+2026-01-05T06:07:05.0998520Z [1m[92m  Downloaded[0m lazy_static v1.5.0
+2026-01-05T06:07:05.1017670Z [1m[92m  Downloaded[0m icu_normalizer_data v2.1.1
+2026-01-05T06:07:05.1060280Z [1m[92m  Downloaded[0m ico v0.4.0
+2026-01-05T06:07:05.1601290Z [1m[92m  Downloaded[0m iana-time-zone v0.1.64
+2026-01-05T06:07:05.1739820Z [1m[92m  Downloaded[0m tower-http v0.6.8
+2026-01-05T06:07:05.2022230Z [1m[92m  Downloaded[0m toml v0.9.10+spec-1.1.0
+2026-01-05T06:07:05.2141960Z [1m[92m  Downloaded[0m tokio-macros v2.6.0
+2026-01-05T06:07:05.2178620Z [1m[92m  Downloaded[0m tinyvec v1.10.0
+2026-01-05T06:07:05.2501820Z [1m[92m  Downloaded[0m time-macros v0.2.24
+2026-01-05T06:07:05.2845240Z [1m[92m  Downloaded[0m tauri-runtime-wry v2.9.3
+2026-01-05T06:07:05.2873530Z [1m[92m  Downloaded[0m tauri-runtime v2.9.2
+2026-01-05T06:07:05.2907170Z [1m[92m  Downloaded[0m pin-utils v0.1.0
+2026-01-05T06:07:05.2942560Z [1m[92m  Downloaded[0m pin-project-lite v0.2.16
+2026-01-05T06:07:05.3137390Z [1m[92m  Downloaded[0m phf_shared v0.11.3
+2026-01-05T06:07:05.3201820Z [1m[92m  Downloaded[0m phf_shared v0.10.0
+2026-01-05T06:07:05.3245560Z [1m[92m  Downloaded[0m phf_shared v0.8.0
+2026-01-05T06:07:05.3265890Z [1m[92m  Downloaded[0m phf_macros v0.11.3
+2026-01-05T06:07:05.3306770Z [1m[92m  Downloaded[0m phf_macros v0.10.0
+2026-01-05T06:07:05.3309300Z [1m[92m  Downloaded[0m phf_generator v0.11.3
+2026-01-05T06:07:05.3331690Z [1m[92m  Downloaded[0m phf_generator v0.10.0
+2026-01-05T06:07:05.3354880Z [1m[92m  Downloaded[0m phf_generator v0.8.0
+2026-01-05T06:07:05.3391090Z [1m[92m  Downloaded[0m phf_codegen v0.11.3
+2026-01-05T06:07:05.3406430Z [1m[92m  Downloaded[0m objc2-web-kit v0.3.2
+2026-01-05T06:07:05.4385960Z [1m[92m  Downloaded[0m objc2-security v0.3.2
+2026-01-05T06:07:05.5093600Z [1m[92m  Downloaded[0m objc2-quartz-core v0.3.2
+2026-01-05T06:07:05.5197800Z [1m[92m  Downloaded[0m objc2-foundation v0.3.2
+2026-01-05T06:07:05.6154040Z [1m[92m  Downloaded[0m objc2-app-kit v0.3.2
+2026-01-05T06:07:05.7431070Z [1m[92m  Downloaded[0m objc2 v0.6.3
+2026-01-05T06:07:05.7785550Z [1m[92m  Downloaded[0m ring v0.17.14
+2026-01-05T06:07:05.9862110Z [1m[92m  Downloaded[0m toml_datetime v0.7.5+spec-1.1.0
+2026-01-05T06:07:05.9908630Z [1m[92m  Downloaded[0m phf_codegen v0.8.0
+2026-01-05T06:07:05.9944950Z [1m[92m  Downloaded[0m option-ext v0.2.0
+2026-01-05T06:07:05.9945600Z [1m[92m  Downloaded[0m once_cell v1.21.3
+2026-01-05T06:07:06.0173600Z [1m[92m  Downloaded[0m objc2-javascript-core v0.3.2
+2026-01-05T06:07:06.0287640Z [1m[92m  Downloaded[0m objc2-core-image v0.3.2
+2026-01-05T06:07:06.0432460Z [1m[92m  Downloaded[0m num-traits v0.2.19
+2026-01-05T06:07:06.0462920Z [1m[92m  Downloaded[0m objc2-exception-helper v0.1.1
+2026-01-05T06:07:06.0492320Z [1m[92m  Downloaded[0m objc2-encode v4.1.0
+2026-01-05T06:07:06.0514380Z [1m[92m  Downloaded[0m objc2-core-video v0.3.2
+2026-01-05T06:07:06.0592570Z [1m[92m  Downloaded[0m objc2-core-text v0.3.2
+2026-01-05T06:07:06.0728090Z [1m[92m  Downloaded[0m num_threads v0.1.7
+2026-01-05T06:07:06.0764340Z [1m[92m  Downloaded[0m url v2.5.7
+2026-01-05T06:07:06.1240700Z [1m[92m  Downloaded[0m unicode-segmentation v1.12.0
+2026-01-05T06:07:06.1320010Z [1m[92m  Downloaded[0m tracing v0.1.44
+2026-01-05T06:07:06.1636800Z [1m[92m  Downloaded[0m tauri v2.9.5
+2026-01-05T06:07:06.2312560Z [1m[92m  Downloaded[0m tao v0.34.5
+2026-01-05T06:07:06.2548230Z [1m[92m  Downloaded[0m syn v2.0.111
+2026-01-05T06:07:06.2816930Z [1m[92m  Downloaded[0m syn v1.0.109
+2026-01-05T06:07:06.3609910Z [1m[92m  Downloaded[0m rustls v0.23.35
+2026-01-05T06:07:06.3915870Z [1m[92m  Downloaded[0m rustix v1.1.3
+2026-01-05T06:07:06.5617560Z [1m[92m  Downloaded[0m regex-syntax v0.8.8
+2026-01-05T06:07:06.5754940Z [1m[92m  Downloaded[0m regex-automata v0.4.13
+2026-01-05T06:07:06.6156580Z [1m[92m  Downloaded[0m untrusted v0.9.0
+2026-01-05T06:07:06.6224670Z [1m[92m  Downloaded[0m unicode-ident v1.0.22
+2026-01-05T06:07:06.6548920Z [1m[92m  Downloaded[0m unic-ucd-version v0.9.0
+2026-01-05T06:07:06.6579260Z [1m[92m  Downloaded[0m unic-ucd-ident v0.9.0
+2026-01-05T06:07:06.6674200Z [1m[92m  Downloaded[0m tray-icon v0.21.2
+2026-01-05T06:07:06.6683210Z [1m[92m  Downloaded[0m tracing-core v0.1.36
+2026-01-05T06:07:06.6725010Z [1m[92m  Downloaded[0m tracing-attributes v0.1.31
+2026-01-05T06:07:06.6812780Z [1m[92m  Downloaded[0m tower-service v0.3.3
+2026-01-05T06:07:06.6840160Z [1m[92m  Downloaded[0m tower-layer v0.3.3
+2026-01-05T06:07:06.6879240Z [1m[92m  Downloaded[0m hyper v1.8.1
+2026-01-05T06:07:06.7096850Z [1m[92m  Downloaded[0m http v1.4.0
+2026-01-05T06:07:06.7603610Z [1m[92m  Downloaded[0m html5ever v0.29.1
+2026-01-05T06:07:06.7703070Z [1m[92m  Downloaded[0m heck v0.5.0
+2026-01-05T06:07:06.7709190Z [1m[92m  Downloaded[0m hashbrown v0.16.1
+2026-01-05T06:07:06.7901570Z [1m[92m  Downloaded[0m hashbrown v0.14.5
+2026-01-05T06:07:06.8038540Z [1m[92m  Downloaded[0m zerovec v0.11.5
+2026-01-05T06:07:06.8177910Z [1m[92m  Downloaded[0m zerofrom v0.1.6
+2026-01-05T06:07:06.8279370Z [1m[92m  Downloaded[0m zerocopy v0.8.31
+2026-01-05T06:07:06.9909460Z [1m[92m  Downloaded[0m yoke v0.8.1
+2026-01-05T06:07:07.0016070Z [1m[92m  Downloaded[0m wry v0.53.5
+2026-01-05T06:07:07.0225690Z [1m[92m  Downloaded[0m objc2-core-foundation v0.3.2
+2026-01-05T06:07:07.0431550Z [1m[92m  Downloaded[0m serde_with v3.16.1
+2026-01-05T06:07:07.1187690Z [1m[92m  Downloaded[0m serde_json v1.0.148
+2026-01-05T06:07:07.1487620Z [1m[92m  Downloaded[0m rust_decimal v1.39.0
+2026-01-05T06:07:07.2071710Z [1m[92m  Downloaded[0m rusqlite v0.31.0
+2026-01-05T06:07:07.2286520Z [1m[92m  Downloaded[0m hex v0.4.3
+2026-01-05T06:07:07.2398290Z [1m[92m  Downloaded[0m hashlink v0.9.1
+2026-01-05T06:07:07.2515460Z [1m[92m  Downloaded[0m hashbrown v0.12.3
+2026-01-05T06:07:07.2608110Z [1m[92m  Downloaded[0m h2 v0.4.12
+2026-01-05T06:07:07.2673240Z [1m[92m  Downloaded[0m glob v0.3.3
+2026-01-05T06:07:07.3055820Z [1m[92m  Downloaded[0m getrandom v0.3.4
+2026-01-05T06:07:07.3126850Z [1m[92m  Downloaded[0m zmij v1.0.2
+2026-01-05T06:07:07.3152490Z [1m[92m  Downloaded[0m zerovec-derive v0.11.2
+2026-01-05T06:07:07.3198200Z [1m[92m  Downloaded[0m zerotrie v0.2.3
+2026-01-05T06:07:07.3262570Z [1m[92m  Downloaded[0m zeroize v1.8.2
+2026-01-05T06:07:07.3298530Z [1m[92m  Downloaded[0m zerofrom-derive v0.1.6
+2026-01-05T06:07:07.3314370Z [1m[92m  Downloaded[0m yoke-derive v0.8.1
+2026-01-05T06:07:07.3328480Z [1m[92m  Downloaded[0m wyz v0.5.1
+2026-01-05T06:07:07.3351170Z [1m[92m  Downloaded[0m time v0.3.44
+2026-01-05T06:07:07.4082890Z [1m[92m  Downloaded[0m objc2-core-graphics v0.3.2
+2026-01-05T06:07:07.4255310Z [1m[92m  Downloaded[0m tauri-plugin-fs v2.4.4
+2026-01-05T06:07:07.4413600Z [1m[92m  Downloaded[0m tauri-plugin-dialog v2.4.2
+2026-01-05T06:07:07.4517430Z [1m[92m  Downloaded[0m rustls-webpki v0.103.8
+2026-01-05T06:07:07.4884350Z [1m[92m  Downloaded[0m rkyv v0.7.45
+2026-01-05T06:07:07.5033520Z [1m[92m  Downloaded[0m reqwest v0.12.28
+2026-01-05T06:07:07.5165030Z [1m[92m  Downloaded[0m regex v1.12.2
+2026-01-05T06:07:07.5275150Z [1m[92m  Downloaded[0m quick-xml v0.38.4
+2026-01-05T06:07:07.5689380Z [1m[92m  Downloaded[0m encoding_rs v0.8.35
+2026-01-05T06:07:07.6014450Z [1m[92m  Downloaded[0m utf-8 v0.7.6
+2026-01-05T06:07:07.6035980Z [1m[92m  Downloaded[0m hyper-rustls v0.27.7
+2026-01-05T06:07:07.6070920Z [1m[92m  Downloaded[0m httpdate v1.0.3
+2026-01-05T06:07:07.6089630Z [1m[92m  Downloaded[0m httparse v1.10.1
+2026-01-05T06:07:07.6136350Z [1m[92m  Downloaded[0m http-body-util v0.1.3
+2026-01-05T06:07:07.6168520Z [1m[92m  Downloaded[0m unic-char-range v0.9.0
+2026-01-05T06:07:07.6198010Z [1m[92m  Downloaded[0m unic-char-property v0.9.0
+2026-01-05T06:07:07.6545320Z [1m[92m  Downloaded[0m typenum v1.19.0
+2026-01-05T06:07:07.6604250Z [1m[92m  Downloaded[0m typeid v1.0.3
+2026-01-05T06:07:07.6624860Z [1m[92m  Downloaded[0m try-lock v0.2.5
+2026-01-05T06:07:07.6638810Z [1m[92m  Downloaded[0m objc2-core-data v0.3.2
+2026-01-05T06:07:07.6738840Z [1m[92m  Downloaded[0m iri-string v0.7.10
+2026-01-05T06:07:07.6883520Z [1m[92m  Downloaded[0m tauri-plugin-log v2.7.1
+2026-01-05T06:07:07.6943650Z [1m[92m  Downloaded[0m tauri-macros v2.5.2
+2026-01-05T06:07:07.7258530Z [1m[92m  Downloaded[0m tauri-build v2.5.3
+2026-01-05T06:07:07.7296860Z [1m[92m  Downloaded[0m synstructure v0.13.2
+2026-01-05T06:07:07.7316090Z [1m[92m  Downloaded[0m socket2 v0.6.1
+2026-01-05T06:07:07.7344090Z [1m[92m  Downloaded[0m slab v0.4.11
+2026-01-05T06:07:07.7367950Z [1m[92m  Downloaded[0m serde_with_macros v3.16.1
+2026-01-05T06:07:07.7417440Z [1m[92m  Downloaded[0m serde_derive v1.0.228
+2026-01-05T06:07:07.7483460Z [1m[92m  Downloaded[0m serde_core v1.0.228
+2026-01-05T06:07:07.7533100Z [1m[92m  Downloaded[0m serde v1.0.228
+2026-01-05T06:07:07.7610920Z [1m[92m  Downloaded[0m selectors v0.24.0
+2026-01-05T06:07:07.7648610Z [1m[92m  Downloaded[0m security-framework v2.11.1
+2026-01-05T06:07:07.7739700Z [1m[92m  Downloaded[0m schemars_derive v0.8.22
+2026-01-05T06:07:07.8054090Z [1m[92m  Downloaded[0m schemars v0.9.0
+2026-01-05T06:07:07.8390490Z [1m[92m  Downloaded[0m schemars v0.8.22
+2026-01-05T06:07:07.9027720Z [1m[92m  Downloaded[0m ryu v1.0.22
+2026-01-05T06:07:07.9090560Z [1m[92m  Downloaded[0m rustversion v1.0.22
+2026-01-05T06:07:07.9157410Z [1m[92m  Downloaded[0m rfd v0.15.4
+2026-01-05T06:07:07.9649850Z [1m[92m  Downloaded[0m rand v0.8.5
+2026-01-05T06:07:07.9715830Z [1m[92m  Downloaded[0m futures-util v0.3.31
+2026-01-05T06:07:08.0007330Z [1m[92m  Downloaded[0m fern v0.7.1
+2026-01-05T06:07:08.0392900Z [1m[92m  Downloaded[0m chrono v0.4.42
+2026-01-05T06:07:08.0519040Z [1m[92m  Downloaded[0m cc v1.2.51
+2026-01-05T06:07:08.0574470Z [1m[92m  Downloaded[0m brotli-decompressor v5.0.0
+2026-01-05T06:07:08.0675690Z [1m[92m  Downloaded[0m brotli v8.0.2
+2026-01-05T06:07:08.0917430Z [1m[92m  Downloaded[0m bitvec v1.0.1
+2026-01-05T06:07:08.1535820Z [1m[92m  Downloaded[0m axum v0.7.9
+2026-01-05T06:07:08.2047780Z [1m[92m  Downloaded[0m aho-corasick v1.1.4
+2026-01-05T06:07:08.2165080Z [1m[92m  Downloaded[0m thiserror-impl v1.0.69
+2026-01-05T06:07:08.2190220Z [1m[92m  Downloaded[0m thiserror v2.0.17
+2026-01-05T06:07:08.2329560Z [1m[92m  Downloaded[0m thiserror v1.0.69
+2026-01-05T06:07:08.2746830Z [1m[92m  Downloaded[0m tendril v0.4.3
+2026-01-05T06:07:08.2789700Z [1m[92m  Downloaded[0m phf v0.11.3
+2026-01-05T06:07:08.2817390Z [1m[92m  Downloaded[0m phf v0.8.0
+2026-01-05T06:07:08.2835120Z [1m[92m  Downloaded[0m parking_lot_core v0.9.12
+2026-01-05T06:07:08.2881150Z [1m[92m  Downloaded[0m parking_lot v0.12.5
+2026-01-05T06:07:08.2927400Z [1m[92m  Downloaded[0m objc2-cloud-kit v0.3.2
+2026-01-05T06:07:08.3043020Z [1m[92m  Downloaded[0m kuchikiki v0.8.8-speedreader
+2026-01-05T06:07:08.3104160Z [1m[92m  Downloaded[0m keyboard-types v0.7.0
+2026-01-05T06:07:08.3135590Z [1m[92m  Downloaded[0m jsonptr v0.6.3
+2026-01-05T06:07:08.3199680Z [1m[92m  Downloaded[0m json-patch v3.0.1
+2026-01-05T06:07:08.3598260Z [1m[92m  Downloaded[0m indexmap v1.9.3
+2026-01-05T06:07:08.3680400Z [1m[92m  Downloaded[0m tauri-plugin v2.5.2
+2026-01-05T06:07:08.3699200Z [1m[92m  Downloaded[0m tauri-codegen v2.5.2
+2026-01-05T06:07:08.3744540Z [1m[92m  Downloaded[0m system-configuration-sys v0.6.0
+2026-01-05T06:07:08.3770020Z [1m[92m  Downloaded[0m system-configuration v0.6.1
+2026-01-05T06:07:08.3813090Z [1m[92m  Downloaded[0m swift-rs v1.0.7
+2026-01-05T06:07:08.3858350Z [1m[92m  Downloaded[0m string_cache_codegen v0.5.4
+2026-01-05T06:07:08.3881820Z [1m[92m  Downloaded[0m string_cache v0.8.9
+2026-01-05T06:07:08.3907100Z [1m[92m  Downloaded[0m stable_deref_trait v1.2.1
+2026-01-05T06:07:08.3929470Z [1m[92m  Downloaded[0m smallvec v1.15.1
+2026-01-05T06:07:08.3995530Z [1m[92m  Downloaded[0m simdutf8 v0.1.5
+2026-01-05T06:07:08.4086130Z [1m[92m  Downloaded[0m simd-adler32 v0.3.8
+2026-01-05T06:07:08.4164320Z [1m[92m  Downloaded[0m signal-hook-registry v1.4.8
+2026-01-05T06:07:08.4483720Z [1m[92m  Downloaded[0m shlex v1.3.0
+2026-01-05T06:07:08.4506710Z [1m[92m  Downloaded[0m sha2 v0.10.9
+2026-01-05T06:07:08.4577880Z [1m[92m  Downloaded[0m servo_arc v0.2.0
+2026-01-05T06:07:08.4600610Z [1m[92m  Downloaded[0m serialize-to-javascript-impl v0.1.2
+2026-01-05T06:07:08.4622690Z [1m[92m  Downloaded[0m serialize-to-javascript v0.1.2
+2026-01-05T06:07:08.4637720Z [1m[92m  Downloaded[0m serde_spanned v1.0.4
+2026-01-05T06:07:08.4666740Z [1m[92m  Downloaded[0m serde_path_to_error v0.1.20
+2026-01-05T06:07:08.4710530Z [1m[92m  Downloaded[0m serde_derive_internals v0.29.1
+2026-01-05T06:07:08.4736470Z [1m[92m  Downloaded[0m serde-untagged v0.1.9
+2026-01-05T06:07:08.4768220Z [1m[92m  Downloaded[0m semver v1.0.27
+2026-01-05T06:07:08.4828130Z [1m[92m  Downloaded[0m security-framework-sys v2.15.0
+2026-01-05T06:07:08.4902500Z [1m[92m  Downloaded[0m seahash v4.1.0
+2026-01-05T06:07:08.4940600Z [1m[92m  Downloaded[0m scopeguard v1.2.0
+2026-01-05T06:07:08.4984190Z [1m[92m  Downloaded[0m schemars v1.2.0
+2026-01-05T06:07:08.5699080Z [1m[92m  Downloaded[0m rustc_version v0.4.1
+2026-01-05T06:07:08.5718080Z [1m[92m  Downloaded[0m rkyv_derive v0.7.45
+2026-01-05T06:07:08.6528340Z [1m[92m  Downloaded[0m rand v0.7.3
+2026-01-05T06:07:08.6618250Z [1m[92m  Downloaded[0m flate2 v1.1.5
+2026-01-05T06:07:08.6723070Z [1m[92m  Downloaded[0m dispatch2 v0.3.0
+2026-01-05T06:07:08.6770750Z [1m[92m  Downloaded[0m derive_more v0.99.20
+2026-01-05T06:07:08.6864300Z [1m[92m  Downloaded[0m darling_core v0.21.3
+2026-01-05T06:07:08.7355010Z [1m[92m  Downloaded[0m darling v0.21.3
+2026-01-05T06:07:08.7503510Z [1m[92m  Downloaded[0m cssparser v0.29.6
+2026-01-05T06:07:08.7545840Z [1m[92m  Downloaded[0m crc32fast v1.5.0
+2026-01-05T06:07:08.7583050Z [1m[92m  Downloaded[0m core-foundation-sys v0.8.7
+2026-01-05T06:07:08.7650690Z [1m[92m  Downloaded[0m core-foundation v0.10.1
+2026-01-05T06:07:08.7710110Z [1m[92m  Downloaded[0m core-foundation v0.9.4
+2026-01-05T06:07:08.7766040Z [1m[92m  Downloaded[0m cfb v0.7.3
+2026-01-05T06:07:08.8308530Z [1m[92m  Downloaded[0m cargo_toml v0.22.3
+2026-01-05T06:07:08.8343740Z [1m[92m  Downloaded[0m cargo_metadata v0.19.2
+2026-01-05T06:07:08.8387290Z [1m[92m  Downloaded[0m camino v1.2.2
+2026-01-05T06:07:08.8444420Z [1m[92m  Downloaded[0m bytes v1.11.0
+2026-01-05T06:07:08.8536750Z [1m[92m  Downloaded[0m byteorder v1.5.0
+2026-01-05T06:07:08.8569850Z [1m[92m  Downloaded[0m bytecheck_derive v0.6.12
+2026-01-05T06:07:08.8583630Z [1m[92m  Downloaded[0m byte-unit v5.2.0
+2026-01-05T06:07:08.8653100Z [1m[92m  Downloaded[0m base64 v0.22.1
+2026-01-05T06:07:08.8718680Z [1m[92m  Downloaded[0m base64 v0.21.7
+2026-01-05T06:07:08.8829360Z [1m[92m  Downloaded[0m axum-core v0.4.5
+2026-01-05T06:07:08.8912980Z [1m[92m  Downloaded[0m autocfg v1.5.0
+2026-01-05T06:07:08.8954600Z [1m[92m  Downloaded[0m anyhow v1.0.100
+2026-01-05T06:07:08.9052480Z [1m[92m  Downloaded[0m alloc-stdlib v0.2.2
+2026-01-05T06:07:08.9080360Z [1m[92m  Downloaded[0m time-core v0.1.6
+2026-01-05T06:07:08.9096160Z [1m[92m  Downloaded[0m phf v0.10.1
+2026-01-05T06:07:08.9109960Z [1m[92m  Downloaded[0m percent-encoding v2.3.2
+2026-01-05T06:07:08.9129270Z [1m[92m  Downloaded[0m num-conv v0.1.0
+2026-01-05T06:07:08.9148050Z [1m[92m  Downloaded[0m itoa v1.0.17
+2026-01-05T06:07:08.9170810Z [1m[92m  Downloaded[0m tap v1.0.1
+2026-01-05T06:07:08.9189430Z [1m[92m  Downloaded[0m sync_wrapper v1.0.2
+2026-01-05T06:07:08.9208500Z [1m[92m  Downloaded[0m subtle v2.6.1
+2026-01-05T06:07:08.9252360Z [1m[92m  Downloaded[0m strsim v0.11.1
+2026-01-05T06:07:08.9735280Z [1m[92m  Downloaded[0m siphasher v1.0.1
+2026-01-05T06:07:08.9782490Z [1m[92m  Downloaded[0m siphasher v0.3.11
+2026-01-05T06:07:08.9801270Z [1m[92m  Downloaded[0m serde_repr v0.1.20
+2026-01-05T06:07:08.9859290Z [1m[92m  Downloaded[0m rustls-pki-types v1.13.2
+2026-01-05T06:07:08.9907230Z [1m[92m  Downloaded[0m rend v0.4.2
+2026-01-05T06:07:08.9933150Z [1m[92m  Downloaded[0m ref-cast-impl v1.0.25
+2026-01-05T06:07:08.9951280Z [1m[92m  Downloaded[0m raw-window-handle v0.6.2
+2026-01-05T06:07:08.9985570Z [1m[92m  Downloaded[0m rand_chacha v0.2.2
+2026-01-05T06:07:09.0009480Z [1m[92m  Downloaded[0m getrandom v0.1.16
+2026-01-05T06:07:09.0082910Z [1m[92m  Downloaded[0m futures-channel v0.3.31
+2026-01-05T06:07:09.0146210Z [1m[92m  Downloaded[0m fallible-iterator v0.3.0
+2026-01-05T06:07:09.0149340Z [1m[92m  Downloaded[0m erased-serde v0.4.9
+2026-01-05T06:07:09.0536690Z [1m[92m  Downloaded[0m displaydoc v0.2.5
+2026-01-05T06:07:09.0930720Z [1m[92m  Downloaded[0m crossbeam-utils v0.8.21
+2026-01-05T06:07:09.0986140Z [1m[92m  Downloaded[0m crossbeam-channel v0.5.15
+2026-01-05T06:07:09.1072620Z [1m[92m  Downloaded[0m cpufeatures v0.2.17
+2026-01-05T06:07:09.1112630Z [1m[92m  Downloaded[0m core-graphics v0.24.0
+2026-01-05T06:07:09.1169500Z [1m[92m  Downloaded[0m cookie v0.18.1
+2026-01-05T06:07:09.1210790Z [1m[92m  Downloaded[0m cfg-if v1.0.4
+2026-01-05T06:07:09.1253170Z [1m[92m  Downloaded[0m rand_pcg v0.2.1
+2026-01-05T06:07:09.1285900Z [1m[92m  Downloaded[0m futures-core v0.3.31
+2026-01-05T06:07:09.1310680Z [1m[92m  Downloaded[0m funty v2.0.0
+2026-01-05T06:07:09.1323780Z [1m[92m  Downloaded[0m foreign-types-macros v0.2.3
+2026-01-05T06:07:09.1388470Z [1m[92m  Downloaded[0m fdeflate v0.3.7
+2026-01-05T06:07:09.1796540Z [1m[92m  Downloaded[0m fallible-streaming-iterator v0.1.9
+2026-01-05T06:07:09.1811820Z [1m[92m  Downloaded[0m errno v0.3.14
+2026-01-05T06:07:09.1841110Z [1m[92m  Downloaded[0m embed-resource v3.0.6
+2026-01-05T06:07:09.1874640Z [1m[92m  Downloaded[0m dyn-clone v1.0.20
+2026-01-05T06:07:09.1932940Z [1m[92m  Downloaded[0m cssparser-macros v0.6.1
+2026-01-05T06:07:09.1947790Z [1m[92m  Downloaded[0m crypto-common v0.1.7
+2026-01-05T06:07:09.1968490Z [1m[92m  Downloaded[0m cfg_aliases v0.2.1
+2026-01-05T06:07:09.1990770Z [1m[92m  Downloaded[0m bitflags v1.3.2
+2026-01-05T06:07:09.2076910Z [1m[92m  Downloaded[0m atomic-waker v1.1.2
+2026-01-05T06:07:09.2115950Z [1m[92m  Downloaded[0m radium v0.7.0
+2026-01-05T06:07:09.2141770Z [1m[92m  Downloaded[0m quote v1.0.42
+2026-01-05T06:07:09.2211640Z [1m[92m  Downloaded[0m proc-macro2 v1.0.104
+2026-01-05T06:07:09.2629530Z [1m[92m  Downloaded[0m png v0.17.16
+2026-01-05T06:07:09.2764240Z [1m[92m  Downloaded[0m generic-array v0.14.7
+2026-01-05T06:07:09.2811480Z [1m[92m  Downloaded[0m fxhash v0.2.1
+2026-01-05T06:07:09.2858600Z [1m[92m  Downloaded[0m futures-task v0.3.31
+2026-01-05T06:07:09.2899930Z [1m[92m  Downloaded[0m futures-sink v0.3.31
+2026-01-05T06:07:09.2929190Z [1m[92m  Downloaded[0m futures-io v0.3.31
+2026-01-05T06:07:09.2959290Z [1m[92m  Downloaded[0m futf v0.1.5
+2026-01-05T06:07:09.2979780Z [1m[92m  Downloaded[0m form_urlencoded v1.2.2
+2026-01-05T06:07:09.3018800Z [1m[92m  Downloaded[0m foreign-types-shared v0.3.1
+2026-01-05T06:07:09.3047540Z [1m[92m  Downloaded[0m fnv v1.0.7
+2026-01-05T06:07:09.3074930Z [1m[92m  Downloaded[0m libsqlite3-sys v0.28.0
+2026-01-05T06:07:09.4102970Z [1m[92m  Downloaded[0m find-msvc-tools v0.1.6
+2026-01-05T06:07:09.4148940Z [1m[92m  Downloaded[0m fastrand v2.3.0
+2026-01-05T06:07:09.4184400Z [1m[92m  Downloaded[0m embed_plist v1.2.2
+2026-01-05T06:07:09.4214400Z [1m[92m  Downloaded[0m dtoa-short v0.3.5
+2026-01-05T06:07:09.4248190Z [1m[92m  Downloaded[0m dtoa v1.0.11
+2026-01-05T06:07:09.4297420Z [1m[92m  Downloaded[0m dpi v0.1.2
+2026-01-05T06:07:09.4951240Z [1m[92m  Downloaded[0m dotenv v0.15.0
+2026-01-05T06:07:09.5055190Z [1m[92m  Downloaded[0m dispatch v0.2.0
+2026-01-05T06:07:09.5150320Z [1m[92m  Downloaded[0m dirs-sys v0.5.0
+2026-01-05T06:07:09.5164350Z [1m[92m  Downloaded[0m darling_macro v0.21.3
+2026-01-05T06:07:09.5194180Z [1m[92m  Downloaded[0m ctor v0.2.9
+2026-01-05T06:07:09.5232640Z [1m[92m  Downloaded[0m core-graphics-types v0.2.0
+2026-01-05T06:07:09.5258550Z [1m[92m  Downloaded[0m convert_case v0.4.0
+2026-01-05T06:07:09.5292220Z [1m[92m  Downloaded[0m bytecheck v0.6.12
+2026-01-05T06:07:09.5326310Z [1m[92m  Downloaded[0m async-trait v0.1.89
+2026-01-05T06:07:09.5507740Z [1m[92m  Downloaded[0m foreign-types v0.5.0
+2026-01-05T06:07:09.5530560Z [1m[92m  Downloaded[0m dirs v6.0.0
+2026-01-05T06:07:09.5563410Z [1m[92m  Downloaded[0m digest v0.10.7
+2026-01-05T06:07:09.5687970Z [1m[92m  Downloaded[0m deranged v0.5.5
+2026-01-05T06:07:09.5767320Z [1m[92m  Downloaded[0m borsh v1.6.0
+2026-01-05T06:07:09.6559740Z [1m[92m  Downloaded[0m ppv-lite86 v0.2.21
+2026-01-05T06:07:09.6609440Z [1m[92m  Downloaded[0m futures-macro v0.3.31
+2026-01-05T06:07:09.6657800Z [1m[92m  Downloaded[0m equivalent v1.0.2
+2026-01-05T06:07:09.6704080Z [1m[92m  Downloaded[0m dunce v1.0.5
+2026-01-05T06:07:09.6761590Z [1m[92m  Downloaded[0m cargo-platform v0.1.9
+2026-01-05T06:07:09.6795190Z [1m[92m  Downloaded[0m ahash v0.7.8
+2026-01-05T06:07:09.6889640Z [1m[92m  Downloaded[0m precomputed-hash v0.1.1
+2026-01-05T06:07:09.6920250Z [1m[92m  Downloaded[0m potential_utf v0.1.4
+2026-01-05T06:07:09.6949190Z [1m[92m  Downloaded[0m getrandom v0.2.16
+2026-01-05T06:07:09.7053450Z [1m[92m  Downloaded[0m arrayvec v0.7.6
+2026-01-05T06:07:09.7090690Z [1m[92m  Downloaded[0m alloc-no-stdlib v2.0.4
+2026-01-05T06:07:09.7428140Z [1m[92m  Downloaded[0m ptr_meta v0.1.4
+2026-01-05T06:07:09.7537470Z [1m[92m  Downloaded[0m powerfmt v0.2.0
+2026-01-05T06:07:09.7583560Z [1m[92m  Downloaded[0m adler2 v2.0.1
+2026-01-05T06:07:09.7640390Z [1m[92m  Downloaded[0m proc-macro-hack v0.5.20+deprecated
+2026-01-05T06:07:09.7716020Z [1m[92m  Downloaded[0m borsh-derive v1.6.0
+2026-01-05T06:07:09.7832850Z [1m[92m  Downloaded[0m block2 v0.6.2
+2026-01-05T06:07:09.7898230Z [1m[92m  Downloaded[0m block-buffer v0.10.4
+2026-01-05T06:07:09.7944800Z [1m[92m  Downloaded[0m bitflags v2.10.0
+2026-01-05T06:07:10.1361780Z [1m[92m   Compiling[0m proc-macro2 v1.0.104
+2026-01-05T06:07:10.1362960Z [1m[92m   Compiling[0m quote v1.0.42
+2026-01-05T06:07:10.1363680Z [1m[92m   Compiling[0m unicode-ident v1.0.22
+2026-01-05T06:07:10.6670370Z [1m[92m   Compiling[0m libc v0.2.178
+2026-01-05T06:07:15.2939450Z [1m[92m   Compiling[0m serde_core v1.0.228
+2026-01-05T06:07:15.3006860Z [1m[92m   Compiling[0m cfg-if v1.0.4
+2026-01-05T06:07:16.1911580Z [1m[92m   Compiling[0m syn v2.0.111
+2026-01-05T06:07:16.8687040Z [1m[92m   Compiling[0m zerocopy v0.8.31
+2026-01-05T06:07:20.5554440Z [1m[92m   Compiling[0m ppv-lite86 v0.2.21
+2026-01-05T06:07:20.7738950Z [1m[92m   Compiling[0m find-msvc-tools v0.1.6
+2026-01-05T06:07:20.9093440Z [1m[92m   Compiling[0m shlex v1.3.0
+2026-01-05T06:07:20.9695370Z [1m[92m   Compiling[0m getrandom v0.2.16
+2026-01-05T06:07:21.0224910Z [1m[92m   Compiling[0m cc v1.2.51
+2026-01-05T06:07:21.0936510Z [1m[92m   Compiling[0m rand_core v0.6.4
+2026-01-05T06:07:21.2799900Z [1m[92m   Compiling[0m synstructure v0.13.2
+2026-01-05T06:07:22.0594130Z [1m[92m   Compiling[0m parking_lot_core v0.9.12
+2026-01-05T06:07:22.3116510Z [1m[92m   Compiling[0m icu_normalizer_data v2.1.1
+2026-01-05T06:07:22.4751540Z [1m[92m   Compiling[0m icu_properties_data v2.1.2
+2026-01-05T06:07:22.6259190Z [1m[92m   Compiling[0m zmij v1.0.2
+2026-01-05T06:07:22.6920090Z [1m[92m   Compiling[0m serde_derive v1.0.228
+2026-01-05T06:07:22.8442610Z [1m[92m   Compiling[0m zerofrom-derive v0.1.6
+2026-01-05T06:07:22.9503920Z [1m[92m   Compiling[0m yoke-derive v0.8.1
+2026-01-05T06:07:23.7619310Z [1m[92m   Compiling[0m zerovec-derive v0.11.2
+2026-01-05T06:07:23.9870600Z [1m[92m   Compiling[0m displaydoc v0.2.5
+2026-01-05T06:07:24.5230950Z [1m[92m   Compiling[0m rand_chacha v0.3.1
+2026-01-05T06:07:24.8064850Z [1m[92m   Compiling[0m bitflags v2.10.0
+2026-01-05T06:07:24.8569750Z [1m[92m   Compiling[0m rand v0.8.5
+2026-01-05T06:07:25.2202150Z [1m[92m   Compiling[0m serde v1.0.228
+2026-01-05T06:07:25.5187160Z [1m[92m   Compiling[0m stable_deref_trait v1.2.1
+2026-01-05T06:07:25.5888200Z [1m[92m   Compiling[0m siphasher v1.0.1
+2026-01-05T06:07:25.7272380Z [1m[92m   Compiling[0m memchr v2.7.6
+2026-01-05T06:07:25.7379650Z [1m[92m   Compiling[0m phf_shared v0.11.3
+2026-01-05T06:07:25.8692920Z [1m[92m   Compiling[0m zerofrom v0.1.6
+2026-01-05T06:07:25.9416600Z [1m[92m   Compiling[0m yoke v0.8.1
+2026-01-05T06:07:26.0922610Z [1m[92m   Compiling[0m smallvec v1.15.1
+2026-01-05T06:07:26.1550020Z [1m[92m   Compiling[0m itoa v1.0.17
+2026-01-05T06:07:26.1657240Z [1m[92m   Compiling[0m phf_generator v0.11.3
+2026-01-05T06:07:26.2360300Z [1m[92m   Compiling[0m getrandom v0.3.4
+2026-01-05T06:07:26.2570160Z [1m[92m   Compiling[0m siphasher v0.3.11
+2026-01-05T06:07:26.2929100Z [1m[92m   Compiling[0m zerovec v0.11.5
+2026-01-05T06:07:26.3719020Z [1m[92m   Compiling[0m getrandom v0.1.16
+2026-01-05T06:07:26.5076370Z [1m[92m   Compiling[0m objc2-exception-helper v0.1.1
+2026-01-05T06:07:26.5800720Z [1m[92m   Compiling[0m typeid v1.0.3
+2026-01-05T06:07:26.6825120Z [1m[92m   Compiling[0m fnv v1.0.7
+2026-01-05T06:07:26.9239170Z [1m[92m   Compiling[0m autocfg v1.5.0
+2026-01-05T06:07:26.9640460Z [1m[92m   Compiling[0m thiserror v2.0.17
+2026-01-05T06:07:27.1557190Z [1m[92m   Compiling[0m tinystr v0.8.2
+2026-01-05T06:07:27.2089170Z [1m[92m   Compiling[0m rand_core v0.5.1
+2026-01-05T06:07:27.3146220Z [1m[92m   Compiling[0m strsim v0.11.1
+2026-01-05T06:07:27.3382530Z [1m[92m   Compiling[0m litemap v0.8.1
+2026-01-05T06:07:27.4568230Z [1m[92m   Compiling[0m ident_case v1.0.1
+2026-01-05T06:07:27.4970400Z [1m[92m   Compiling[0m serde_json v1.0.148
+2026-01-05T06:07:27.5081170Z [1m[92m   Compiling[0m erased-serde v0.4.9
+2026-01-05T06:07:27.7263120Z [1m[92m   Compiling[0m thiserror v1.0.69
+2026-01-05T06:07:27.7599470Z [1m[92m   Compiling[0m writeable v0.6.2
+2026-01-05T06:07:28.0133430Z [1m[92m   Compiling[0m objc2 v0.6.3
+2026-01-05T06:07:28.2040730Z [1m[92m   Compiling[0m syn v1.0.109
+2026-01-05T06:07:28.2763420Z [1m[92m   Compiling[0m icu_locale_core v2.1.1
+2026-01-05T06:07:28.4381200Z [1m[92m   Compiling[0m darling_core v0.21.3
+2026-01-05T06:07:29.3070580Z [1m[92m   Compiling[0m potential_utf v0.1.4
+2026-01-05T06:07:29.4092220Z [1m[92m   Compiling[0m phf_macros v0.11.3
+2026-01-05T06:07:29.4195390Z [1m[92m   Compiling[0m zerotrie v0.2.3
+2026-01-05T06:07:29.6644840Z [1m[92m   Compiling[0m thiserror-impl v2.0.17
+2026-01-05T06:07:29.9553690Z [1m[92m   Compiling[0m objc2-encode v4.1.0
+2026-01-05T06:07:30.8698710Z [1m[92m   Compiling[0m icu_provider v2.1.1
+2026-01-05T06:07:31.0312470Z [1m[92m   Compiling[0m darling_macro v0.21.3
+2026-01-05T06:07:31.1088010Z [1m[92m   Compiling[0m icu_collections v2.1.1
+2026-01-05T06:07:32.3215890Z [1m[92m   Compiling[0m rand_pcg v0.2.1
+2026-01-05T06:07:32.4143370Z [1m[92m   Compiling[0m rand_chacha v0.2.2
+2026-01-05T06:07:32.4930980Z [1m[92m   Compiling[0m phf_shared v0.8.0
+2026-01-05T06:07:32.5334200Z [1m[92m   Compiling[0m thiserror-impl v1.0.69
+2026-01-05T06:07:32.6196070Z [1m[92m   Compiling[0m anyhow v1.0.100
+2026-01-05T06:07:32.9018160Z [1m[92m   Compiling[0m proc-macro-hack v0.5.20+deprecated
+2026-01-05T06:07:33.4019830Z [1m[92m   Compiling[0m rand v0.7.3
+2026-01-05T06:07:33.6111460Z [1m[92m   Compiling[0m darling v0.21.3
+2026-01-05T06:07:33.6611450Z [1m[92m   Compiling[0m phf_shared v0.10.0
+2026-01-05T06:07:33.7948040Z [1m[92m   Compiling[0m scopeguard v1.2.0
+2026-01-05T06:07:33.8455580Z [1m[92m   Compiling[0m new_debug_unreachable v1.0.6
+2026-01-05T06:07:33.8925110Z [1m[92m   Compiling[0m once_cell v1.21.3
+2026-01-05T06:07:34.1352180Z [1m[92m   Compiling[0m byteorder v1.5.0
+2026-01-05T06:07:34.2332190Z [1m[92m   Compiling[0m version_check v0.9.5
+2026-01-05T06:07:34.4039240Z [1m[92m   Compiling[0m phf_generator v0.8.0
+2026-01-05T06:07:34.5703010Z [1m[92m   Compiling[0m lock_api v0.4.14
+2026-01-05T06:07:34.8744590Z [1m[92m   Compiling[0m phf_generator v0.10.0
+2026-01-05T06:07:34.8853960Z [1m[92m   Compiling[0m serde_with_macros v3.16.1
+2026-01-05T06:07:34.9974340Z [1m[92m   Compiling[0m icu_properties v2.1.2
+2026-01-05T06:07:36.2154440Z [1m[92m   Compiling[0m icu_normalizer v2.1.1
+2026-01-05T06:07:36.6680440Z [1m[92m   Compiling[0m phf_codegen v0.11.3
+2026-01-05T06:07:36.6997680Z [1m[92m   Compiling[0m string_cache_codegen v0.5.4
+2026-01-05T06:07:36.9881030Z [1m[92m   Compiling[0m mac v0.1.1
+2026-01-05T06:07:37.1180440Z [1m[92m   Compiling[0m precomputed-hash v0.1.1
+2026-01-05T06:07:37.1368460Z [1m[92m   Compiling[0m winnow v0.7.14
+2026-01-05T06:07:37.1699200Z [1m[92m   Compiling[0m phf_macros v0.10.0
+2026-01-05T06:07:37.3262680Z [1m[92m   Compiling[0m futf v0.1.5
+2026-01-05T06:07:37.4062020Z [1m[92m   Compiling[0m markup5ever v0.14.1
+2026-01-05T06:07:37.9285770Z [1m[92m   Compiling[0m cssparser v0.29.6
+2026-01-05T06:07:37.9911900Z [1m[92m   Compiling[0m idna_adapter v1.2.1
+2026-01-05T06:07:38.0931460Z [1m[92m   Compiling[0m parking_lot v0.12.5
+2026-01-05T06:07:38.4048280Z [1m[92m   Compiling[0m phf_codegen v0.8.0
+2026-01-05T06:07:38.4652420Z [1m[92m   Compiling[0m semver v1.0.27
+2026-01-05T06:07:38.8103500Z [1m[92m   Compiling[0m serde_spanned v1.0.4
+2026-01-05T06:07:38.9109070Z [1m[92m   Compiling[0m toml_datetime v0.7.5+spec-1.1.0
+2026-01-05T06:07:39.3117250Z [1m[92m   Compiling[0m bytes v1.11.0
+2026-01-05T06:07:39.4989310Z [1m[92m   Compiling[0m percent-encoding v2.3.2
+2026-01-05T06:07:39.6545640Z [1m[92m   Compiling[0m bitflags v1.3.2
+2026-01-05T06:07:39.7091130Z [1m[92m   Compiling[0m dtoa v1.0.11
+2026-01-05T06:07:39.8493640Z [1m[92m   Compiling[0m utf8_iter v1.0.4
+2026-01-05T06:07:39.9837790Z [1m[92m   Compiling[0m time-core v0.1.6
+2026-01-05T06:07:40.1456150Z [1m[92m   Compiling[0m toml_parser v1.0.6+spec-1.1.0
+2026-01-05T06:07:40.1558790Z [1m[92m   Compiling[0m toml_writer v1.0.6+spec-1.1.0
+2026-01-05T06:07:40.4285900Z [1m[92m   Compiling[0m log v0.4.29
+2026-01-05T06:07:40.4894790Z [1m[92m   Compiling[0m utf-8 v0.7.6
+2026-01-05T06:07:40.5516840Z [1m[92m   Compiling[0m num-conv v0.1.0
+2026-01-05T06:07:40.6022600Z [1m[92m   Compiling[0m tendril v0.4.3
+2026-01-05T06:07:40.6608870Z [1m[92m   Compiling[0m idna v1.1.0
+2026-01-05T06:07:40.8567620Z [1m[92m   Compiling[0m dtoa-short v0.3.5
+2026-01-05T06:07:40.9286680Z [1m[92m   Compiling[0m form_urlencoded v1.2.2
+2026-01-05T06:07:41.0304710Z [1m[92m   Compiling[0m toml v0.9.10+spec-1.1.0
+2026-01-05T06:07:41.4533280Z [1m[92m   Compiling[0m selectors v0.24.0
+2026-01-05T06:07:41.4940710Z [1m[92m   Compiling[0m string_cache v0.8.9
+2026-01-05T06:07:41.6389570Z [1m[92m   Compiling[0m uuid v1.19.0
+2026-01-05T06:07:41.9465380Z [1m[92m   Compiling[0m phf v0.10.1
+2026-01-05T06:07:42.6125260Z [1m[92m   Compiling[0m objc2-core-foundation v0.3.2
+2026-01-05T06:07:43.5064530Z [1m[92m   Compiling[0m phf v0.11.3
+2026-01-05T06:07:43.5167550Z [1m[92m   Compiling[0m indexmap v1.9.3
+2026-01-05T06:07:43.6940900Z [1m[92m   Compiling[0m aho-corasick v1.1.4
+2026-01-05T06:07:43.7760540Z [1m[92m   Compiling[0m cssparser-macros v0.6.1
+2026-01-05T06:07:44.2198900Z [1m[92m   Compiling[0m ctor v0.2.9
+2026-01-05T06:07:44.7418220Z [1m[92m   Compiling[0m hashbrown v0.16.1
+2026-01-05T06:07:45.6747990Z [1m[92m   Compiling[0m convert_case v0.4.0
+2026-01-05T06:07:45.6950840Z [1m[92m   Compiling[0m nodrop v0.1.14
+2026-01-05T06:07:45.7556410Z [1m[92m   Compiling[0m matches v0.1.10
+2026-01-05T06:07:45.8001930Z [1m[92m   Compiling[0m alloc-no-stdlib v2.0.4
+2026-01-05T06:07:45.8808440Z [1m[92m   Compiling[0m unic-char-range v0.9.0
+2026-01-05T06:07:45.9629260Z [1m[92m   Compiling[0m camino v1.2.2
+2026-01-05T06:07:46.1725460Z [1m[92m   Compiling[0m unic-common v0.9.0
+2026-01-05T06:07:46.2462460Z [1m[92m   Compiling[0m equivalent v1.0.2
+2026-01-05T06:07:46.3222770Z [1m[92m   Compiling[0m core-foundation-sys v0.8.7
+2026-01-05T06:07:46.3861880Z [1m[92m   Compiling[0m regex-syntax v0.8.8
+2026-01-05T06:07:46.5395550Z [1m[92m   Compiling[0m indexmap v2.12.1
+2026-01-05T06:07:46.7128660Z [1m[92m   Compiling[0m unic-ucd-version v0.9.0
+2026-01-05T06:07:46.7731950Z [1m[92m   Compiling[0m derive_more v0.99.20
+2026-01-05T06:07:47.7200290Z [1m[92m   Compiling[0m unic-char-property v0.9.0
+2026-01-05T06:07:47.8214280Z [1m[92m   Compiling[0m alloc-stdlib v0.2.2
+2026-01-05T06:07:48.8884940Z [1m[92m   Compiling[0m servo_arc v0.2.0
+2026-01-05T06:07:50.6807430Z [1m[92m   Compiling[0m regex-automata v0.4.13
+2026-01-05T06:07:50.7292710Z [1m[92m   Compiling[0m url v2.5.7
+2026-01-05T06:07:51.6398720Z [1m[92m   Compiling[0m fxhash v0.2.1
+2026-01-05T06:07:51.6467570Z [1m[92m   Compiling[0m phf v0.8.0
+2026-01-05T06:07:51.7235760Z [1m[92m   Compiling[0m swift-rs v1.0.7
+2026-01-05T06:07:51.9546410Z [1m[92m   Compiling[0m match_token v0.1.0
+2026-01-05T06:07:52.4292180Z [1m[92m   Compiling[0m serde_derive_internals v0.29.1
+2026-01-05T06:07:52.4998850Z [1m[92m   Compiling[0m hashbrown v0.12.3
+2026-01-05T06:07:53.1376780Z [1m[92m   Compiling[0m schemars v0.8.22
+2026-01-05T06:07:53.4180830Z [1m[92m   Compiling[0m value-bag v1.12.0
+2026-01-05T06:07:53.5550370Z [1m[92m   Compiling[0m schemars_derive v0.8.22
+2026-01-05T06:07:54.1763140Z [1m[92m   Compiling[0m regex v1.12.2
+2026-01-05T06:07:54.5789710Z [1m[92m   Compiling[0m html5ever v0.29.1
+2026-01-05T06:07:55.3130330Z [1m[92m   Compiling[0m brotli-decompressor v5.0.0
+2026-01-05T06:07:55.4928730Z [1m[92m   Compiling[0m unic-ucd-ident v0.9.0
+2026-01-05T06:07:55.8574190Z [1m[92m   Compiling[0m cfb v0.7.3
+2026-01-05T06:07:56.2125630Z [1m[92m   Compiling[0m jsonptr v0.6.3
+2026-01-05T06:07:56.4185630Z [1m[92m   Compiling[0m cargo-platform v0.1.9
+2026-01-05T06:07:56.6275560Z [1m[92m   Compiling[0m dyn-clone v1.0.20
+2026-01-05T06:07:56.6415750Z [1m[92m   Compiling[0m base64 v0.21.7
+2026-01-05T06:07:56.6561860Z [1m[92m   Compiling[0m same-file v1.0.6
+2026-01-05T06:07:56.7215760Z [1m[92m   Compiling[0m dunce v1.0.5
+2026-01-05T06:07:56.7831020Z [1m[92m   Compiling[0m walkdir v2.5.0
+2026-01-05T06:07:57.2943730Z [1m[92m   Compiling[0m http v1.4.0
+2026-01-05T06:07:57.3987770Z [1m[92m   Compiling[0m cargo_metadata v0.19.2
+2026-01-05T06:07:58.4823460Z [1m[92m   Compiling[0m json-patch v3.0.1
+2026-01-05T06:07:58.7508580Z [1m[92m   Compiling[0m infer v0.19.0
+2026-01-05T06:07:59.1455140Z [1m[92m   Compiling[0m brotli v8.0.2
+2026-01-05T06:07:59.1700740Z [1m[92m   Compiling[0m kuchikiki v0.8.8-speedreader
+2026-01-05T06:07:59.2649750Z [1m[92m   Compiling[0m urlpattern v0.3.0
+2026-01-05T06:07:59.8010860Z [1m[92m   Compiling[0m serde-untagged v0.1.9
+2026-01-05T06:08:00.1273400Z [1m[92m   Compiling[0m serde_with v3.16.1
+2026-01-05T06:08:00.4586100Z [1m[92m   Compiling[0m block2 v0.6.2
+2026-01-05T06:08:01.0956780Z [1m[92m   Compiling[0m errno v0.3.14
+2026-01-05T06:08:02.3025510Z [1m[92m   Compiling[0m glob v0.3.3
+2026-01-05T06:08:02.7051980Z [1m[92m   Compiling[0m pin-project-lite v0.2.16
+2026-01-05T06:08:04.6460720Z [1m[92m   Compiling[0m tauri-utils v2.8.1
+2026-01-05T06:08:05.8696710Z [1m[92m   Compiling[0m objc2-foundation v0.3.2
+2026-01-05T06:08:08.8778310Z [1m[92m   Compiling[0m powerfmt v0.2.0
+2026-01-05T06:08:09.2097560Z [1m[92m   Compiling[0m deranged v0.5.5
+2026-01-05T06:08:12.1010710Z [1m[92m   Compiling[0m crc32fast v1.5.0
+2026-01-05T06:08:13.7054470Z [1m[92m   Compiling[0m time v0.3.44
+2026-01-05T06:08:15.5591030Z [1m[92m   Compiling[0m signal-hook-registry v1.4.8
+2026-01-05T06:08:16.1329730Z [1m[92m   Compiling[0m quick-xml v0.38.4
+2026-01-05T06:08:16.8744550Z [1m[92m   Compiling[0m tokio-macros v2.6.0
+2026-01-05T06:08:17.5936940Z [1m[92m   Compiling[0m socket2 v0.6.1
+2026-01-05T06:08:18.4168010Z [1m[92m   Compiling[0m mio v1.1.1
+2026-01-05T06:08:19.2497080Z [1m[92m   Compiling[0m base64 v0.22.1
+2026-01-05T06:08:19.5142060Z [1m[92m   Compiling[0m plist v1.8.0
+2026-01-05T06:08:20.4482280Z [1m[92m   Compiling[0m tokio v1.48.0
+2026-01-05T06:08:26.4056330Z [1m[92m   Compiling[0m rustc_version v0.4.1
+2026-01-05T06:08:26.8023250Z [1m[92m   Compiling[0m option-ext v0.2.0
+2026-01-05T06:08:26.8381480Z [1m[92m   Compiling[0m futures-core v0.3.31
+2026-01-05T06:08:26.9184640Z [1m[92m   Compiling[0m dirs-sys v0.5.0
+2026-01-05T06:08:27.1882600Z [1m[92m   Compiling[0m embed-resource v3.0.6
+2026-01-05T06:08:27.4347300Z [1m[92m   Compiling[0m objc2-quartz-core v0.3.2
+2026-01-05T06:08:28.0081980Z [1m[92m   Compiling[0m objc2-cloud-kit v0.3.2
+2026-01-05T06:08:28.4199920Z [1m[92m   Compiling[0m objc2-core-image v0.3.2
+2026-01-05T06:08:28.8939940Z [1m[92m   Compiling[0m objc2-core-data v0.3.2
+2026-01-05T06:08:29.5642810Z [1m[92m   Compiling[0m objc2-core-video v0.3.2
+2026-01-05T06:08:29.6859750Z [1m[92m   Compiling[0m objc2-core-text v0.3.2
+2026-01-05T06:08:30.0000330Z [1m[92m   Compiling[0m objc2-core-graphics v0.3.2
+2026-01-05T06:08:30.7798290Z [1m[92m   Compiling[0m typenum v1.19.0
+2026-01-05T06:08:31.1454490Z [1m[92m   Compiling[0m heck v0.5.0
+2026-01-05T06:08:33.4346560Z [1m[92m   Compiling[0m objc2-app-kit v0.3.2
+2026-01-05T06:08:33.9548210Z [1m[92m   Compiling[0m tauri-winres v0.3.5
+2026-01-05T06:08:36.8594180Z [1m[92m   Compiling[0m dirs v6.0.0
+2026-01-05T06:08:36.9343700Z [1m[92m   Compiling[0m cargo_toml v0.22.3
+2026-01-05T06:08:38.0417340Z [1m[92m   Compiling[0m generic-array v0.14.7
+2026-01-05T06:08:39.2802120Z [1m[92m   Compiling[0m tauri-build v2.5.3
+2026-01-05T06:08:41.0184810Z [1m[92m   Compiling[0m simd-adler32 v0.3.8
+2026-01-05T06:08:42.7335160Z [1m[92m   Compiling[0m tauri-plugin v2.5.2
+2026-01-05T06:08:43.5219080Z [1m[92m   Compiling[0m time-macros v0.2.24
+2026-01-05T06:08:44.6292330Z [1m[92m   Compiling[0m tracing-core v0.1.36
+2026-01-05T06:08:46.4000580Z [1m[92m   Compiling[0m num_threads v0.1.7
+2026-01-05T06:08:46.5466530Z [1m[92m   Compiling[0m crossbeam-utils v0.8.21
+2026-01-05T06:08:46.8358770Z [1m[92m   Compiling[0m adler2 v2.0.1
+2026-01-05T06:08:50.3543260Z [1m[92m   Compiling[0m raw-window-handle v0.6.2
+2026-01-05T06:08:58.6159700Z [1m[92m   Compiling[0m miniz_oxide v0.8.9
+2026-01-05T06:08:59.3228410Z [1m[92m   Compiling[0m tracing v0.1.44
+2026-01-05T06:08:59.9440550Z [1m[92m   Compiling[0m tauri v2.9.5
+2026-01-05T06:09:02.1988920Z [1m[92m   Compiling[0m dpi v0.1.2
+2026-01-05T06:09:02.5425160Z [1m[92m   Compiling[0m cookie v0.18.1
+2026-01-05T06:09:03.4622110Z [1m[92m   Compiling[0m pin-utils v0.1.0
+2026-01-05T06:09:07.7168440Z [1m[92m   Compiling[0m flate2 v1.1.5
+2026-01-05T06:09:10.7220310Z [1m[92m   Compiling[0m crypto-common v0.1.7
+2026-01-05T06:09:10.7912750Z [1m[92m   Compiling[0m block-buffer v0.10.4
+2026-01-05T06:09:10.8529580Z [1m[92m   Compiling[0m fdeflate v0.3.7
+2026-01-05T06:09:12.4648390Z [1m[92m   Compiling[0m http-body v1.0.1
+2026-01-05T06:09:12.6628630Z [1m[92m   Compiling[0m core-foundation v0.10.1
+2026-01-05T06:09:13.3175740Z [1m[92m   Compiling[0m core-foundation v0.9.4
+2026-01-05T06:09:13.7183320Z [1m[92m   Compiling[0m objc2-security v0.3.2
+2026-01-05T06:09:13.9022700Z [1m[92m   Compiling[0m objc2-javascript-core v0.3.2
+2026-01-05T06:09:14.1679290Z [1m[92m   Compiling[0m foreign-types-macros v0.2.3
+2026-01-05T06:09:15.1570140Z [1m[92m   Compiling[0m foreign-types-shared v0.3.1
+2026-01-05T06:09:15.3394420Z [1m[92m   Compiling[0m futures-task v0.3.31
+2026-01-05T06:09:16.5780010Z [1m[92m   Compiling[0m futures-util v0.3.31
+2026-01-05T06:09:18.3345570Z [1m[92m   Compiling[0m foreign-types v0.5.0
+2026-01-05T06:09:19.3462810Z [1m[92m   Compiling[0m objc2-web-kit v0.3.2
+2026-01-05T06:09:20.0777890Z [1m[92m   Compiling[0m core-graphics-types v0.2.0
+2026-01-05T06:09:20.4018870Z [1m[92m   Compiling[0m png v0.17.16
+2026-01-05T06:09:21.1957850Z [1m[92m   Compiling[0m digest v0.10.7
+2026-01-05T06:09:26.6444670Z [1m[92m   Compiling[0m crossbeam-channel v0.5.15
+2026-01-05T06:09:28.8927310Z [1m[92m   Compiling[0m cpufeatures v0.2.17
+2026-01-05T06:09:28.9531110Z [1m[92m   Compiling[0m tauri-runtime v2.9.2
+2026-01-05T06:09:29.1638500Z [1m[92m   Compiling[0m mime v0.3.17
+2026-01-05T06:09:29.5678550Z [1m[92m   Compiling[0m tower-service v0.3.3
+2026-01-05T06:09:29.7198990Z [1m[92m   Compiling[0m wry v0.53.5
+2026-01-05T06:09:30.5020900Z [1m[92m   Compiling[0m futures-sink v0.3.31
+2026-01-05T06:09:30.5957080Z [1m[92m   Compiling[0m system-configuration-sys v0.6.0
+2026-01-05T06:09:30.7730060Z [1m[92m   Compiling[0m rustix v1.1.3
+2026-01-05T06:09:31.1694120Z [1m[92m   Compiling[0m httparse v1.10.1
+2026-01-05T06:09:31.3839970Z [1m[92m   Compiling[0m tokio-util v0.7.17
+2026-01-05T06:09:31.5075170Z [1m[92m   Compiling[0m sha2 v0.10.9
+2026-01-05T06:09:31.6429730Z [1m[92m   Compiling[0m ico v0.4.0
+2026-01-05T06:09:32.6595690Z [1m[92m   Compiling[0m core-graphics v0.24.0
+2026-01-05T06:09:33.7395110Z [1m[92m   Compiling[0m num-traits v0.2.19
+2026-01-05T06:09:33.9643280Z [1m[92m   Compiling[0m slab v0.4.11
+2026-01-05T06:09:34.0791480Z [1m[92m   Compiling[0m try-lock v0.2.5
+2026-01-05T06:09:34.0994390Z [1m[92m   Compiling[0m atomic-waker v1.1.2
+2026-01-05T06:09:34.1470010Z [1m[92m   Compiling[0m tauri-runtime-wry v2.9.3
+2026-01-05T06:09:34.1724680Z [1m[92m   Compiling[0m dispatch v0.2.0
+2026-01-05T06:09:34.3861890Z [1m[92m   Compiling[0m unicode-segmentation v1.12.0
+2026-01-05T06:09:34.4156210Z [1m[92m   Compiling[0m lazy_static v1.5.0
+2026-01-05T06:09:34.4860460Z [1m[92m   Compiling[0m tao v0.34.5
+2026-01-05T06:09:34.8850380Z [1m[92m   Compiling[0m keyboard-types v0.7.0
+2026-01-05T06:09:39.5540170Z [1m[92m   Compiling[0m h2 v0.4.12
+2026-01-05T06:09:39.6233170Z [1m[92m   Compiling[0m want v0.3.1
+2026-01-05T06:09:43.9530120Z [1m[92m   Compiling[0m tauri-codegen v2.5.2
+2026-01-05T06:09:47.9343340Z [1m[92m   Compiling[0m tauri-plugin-fs v2.4.4
+2026-01-05T06:09:48.7768450Z [1m[92m   Compiling[0m futures-channel v0.3.31
+2026-01-05T06:09:48.9475020Z [1m[92m   Compiling[0m sync_wrapper v1.0.2
+2026-01-05T06:09:49.1416020Z [1m[92m   Compiling[0m security-framework-sys v2.15.0
+2026-01-05T06:09:49.2639870Z [1m[92m   Compiling[0m ahash v0.8.12
+2026-01-05T06:09:49.4682060Z [1m[92m   Compiling[0m serialize-to-javascript-impl v0.1.2
+2026-01-05T06:09:49.8722400Z [1m[92m   Compiling[0m fastrand v2.3.0
+2026-01-05T06:09:50.1288080Z [1m[92m   Compiling[0m tower-layer v0.3.3
+2026-01-05T06:09:50.4215510Z [1m[92m   Compiling[0m httpdate v1.0.3
+2026-01-05T06:09:50.7889300Z [1m[92m   Compiling[0m native-tls v0.2.14
+2026-01-05T06:09:51.0421210Z [1m[92m   Compiling[0m hyper v1.8.1
+2026-01-05T06:09:51.7412470Z [1m[92m   Compiling[0m tempfile v3.24.0
+2026-01-05T06:09:52.6153110Z [1m[92m   Compiling[0m serialize-to-javascript v0.1.2
+2026-01-05T06:09:54.4725910Z [1m[92m   Compiling[0m security-framework v2.11.1
+2026-01-05T06:09:56.6274020Z [1m[92m   Compiling[0m system-configuration v0.6.1
+2026-01-05T06:09:57.1401550Z [1m[92m   Compiling[0m tauri-macros v2.5.2
+2026-01-05T06:09:59.0471400Z [1m[92m   Compiling[0m muda v0.17.1
+2026-01-05T06:09:59.3384670Z [1m[92m   Compiling[0m http-body-util v0.1.3
+2026-01-05T06:09:59.4826090Z [1m[92m   Compiling[0m window-vibrancy v0.6.0
+2026-01-05T06:09:59.6690970Z [1m[92m   Compiling[0m serde_repr v0.1.20
+2026-01-05T06:09:59.9792970Z [1m[92m   Compiling[0m rust_decimal v1.39.0
+2026-01-05T06:10:00.2616990Z [1m[92m   Compiling[0m vcpkg v0.2.15
+2026-01-05T06:10:00.6226690Z [1m[92m   Compiling[0m pkg-config v0.3.32
+2026-01-05T06:10:00.9435480Z [1m[92m   Compiling[0m ipnet v2.11.0
+2026-01-05T06:10:02.1691980Z [1m[92m   Compiling[0m embed_plist v1.2.2
+2026-01-05T06:10:02.2199620Z [1m[92m   Compiling[0m rustversion v1.0.22
+2026-01-05T06:10:02.5221620Z [1m[92m   Compiling[0m hyper-util v0.1.19
+2026-01-05T06:10:05.0927350Z [1m[92m   Compiling[0m libsqlite3-sys v0.28.0
+2026-01-05T06:10:06.3496050Z [1m[92m   Compiling[0m tower v0.5.2
+2026-01-05T06:10:07.0162050Z [1m[92m   Compiling[0m tauri-plugin-log v2.7.1
+2026-01-05T06:10:07.7189060Z [1m[92m   Compiling[0m tauri-plugin-dialog v2.4.2
+2026-01-05T06:10:08.4493250Z [1m[92m   Compiling[0m ryu v1.0.22
+2026-01-05T06:10:08.7424120Z [1m[92m   Compiling[0m rfd v0.15.4
+2026-01-05T06:10:08.9537010Z [1m[92m   Compiling[0m arrayvec v0.7.6
+2026-01-05T06:10:10.9350490Z [1m[92m   Compiling[0m serde_urlencoded v0.7.1
+2026-01-05T06:10:11.4199760Z [1m[92m   Compiling[0m hashbrown v0.14.5
+2026-01-05T06:10:12.0348930Z [1m[92m   Compiling[0m tokio-native-tls v0.3.1
+2026-01-05T06:10:16.4075590Z [1m[92m   Compiling[0m dispatch2 v0.3.0
+2026-01-05T06:10:16.8594110Z [1m[92m   Compiling[0m async-trait v0.1.89
+2026-01-05T06:10:17.5921790Z [1m[92m   Compiling[0m utf8-width v0.1.8
+2026-01-05T06:10:17.6688500Z [1m[92m   Compiling[0m zeroize v1.8.2
+2026-01-05T06:10:17.7791270Z [1m[92m   Compiling[0m iri-string v0.7.10
+2026-01-05T06:10:20.2777460Z [1m[92m   Compiling[0m tower-http v0.6.8
+2026-01-05T06:10:21.2026610Z [1m[92m   Compiling[0m rustls-pki-types v1.13.2
+2026-01-05T06:10:21.9076070Z [1m[92m   Compiling[0m byte-unit v5.2.0
+2026-01-05T06:10:22.2959950Z [1m[92m   Compiling[0m axum-core v0.4.5
+2026-01-05T06:10:26.3024260Z [1m[92m   Compiling[0m hyper-tls v0.6.0
+2026-01-05T06:10:26.4888330Z [1m[92m   Compiling[0m hashlink v0.9.1
+2026-01-05T06:10:27.6567500Z [1m[92m   Compiling[0m vesta v1.5.0 (/Users/runner/work/vesta/vesta/src-tauri)
+2026-01-05T06:10:28.3107400Z [1m[92m   Compiling[0m fern v0.7.1
+2026-01-05T06:10:28.3794450Z [1m[92m   Compiling[0m iana-time-zone v0.1.64
+2026-01-05T06:10:28.5179060Z [1m[92m   Compiling[0m serde_path_to_error v0.1.20
+2026-01-05T06:10:29.1140450Z [1m[92m   Compiling[0m encoding_rs v0.8.35
+2026-01-05T06:10:29.9653480Z [1m[92m   Compiling[0m matchit v0.7.3
+2026-01-05T06:10:30.3698000Z [1m[92m   Compiling[0m fallible-iterator v0.3.0
+2026-01-05T06:10:30.6620780Z [1m[92m   Compiling[0m fallible-streaming-iterator v0.1.9
+2026-01-05T06:10:30.7429000Z [1m[92m   Compiling[0m axum v0.7.9
+2026-01-05T06:10:34.0683060Z [1m[92m   Compiling[0m reqwest v0.12.28
+2026-01-05T06:10:38.9203260Z [1m[92m   Compiling[0m chrono v0.4.42
+2026-01-05T06:10:41.2007360Z [1m[92m   Compiling[0m rusqlite v0.31.0
+2026-01-05T06:10:43.3441650Z [1m[92m   Compiling[0m dotenv v0.15.0
+2026-01-05T06:10:43.9345010Z [1m[92m   Compiling[0m hex v0.4.3
+2026-01-05T06:10:47.9264180Z [1m[33mwarning[0m[1m: unused import: `Manager`[0m
+2026-01-05T06:10:47.9265020Z  [1m[94m--> [0msrc/whatsapp/monitor.rs:3:33
+2026-01-05T06:10:47.9265440Z   [1m[94m|[0m
+2026-01-05T06:10:47.9282400Z [1m[94m3[0m [1m[94m|[0m use tauri::{AppHandle, Emitter, Manager};
+2026-01-05T06:10:47.9283200Z   [1m[94m|[0m                                 [1m[33m^^^^^^^[0m
+2026-01-05T06:10:47.9284260Z   [1m[94m|[0m
+2026-01-05T06:10:47.9284750Z   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+2026-01-05T06:10:47.9285950Z 
+2026-01-05T06:10:48.9289780Z [1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+2026-01-05T06:10:48.9290480Z  [1m[94m--> [0msrc/db.rs:8:9
+2026-01-05T06:10:48.9290880Z   [1m[94m|[0m
+2026-01-05T06:10:48.9291610Z [1m[94m8[0m [1m[94m|[0m     let mut conn = Connection::open(path_ref)?;
+2026-01-05T06:10:48.9292190Z   [1m[94m|[0m         [1m[94m----[0m[1m[33m^^^^[0m
+2026-01-05T06:10:48.9292610Z   [1m[94m|[0m         [1m[94m|[0m
+2026-01-05T06:10:48.9293420Z   [1m[94m|[0m         [1m[94mhelp: remove this `mut`[0m
+2026-01-05T06:10:48.9293900Z   [1m[94m|[0m
+2026-01-05T06:10:48.9294560Z   [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+2026-01-05T06:10:48.9295500Z 
+2026-01-05T06:10:48.9295870Z [1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+2026-01-05T06:10:48.9296310Z   [1m[94m--> [0msrc/db.rs:31:9
+2026-01-05T06:10:48.9296690Z    [1m[94m|[0m
+2026-01-05T06:10:48.9297350Z [1m[94m31[0m [1m[94m|[0m     let mut conn = Connection::open(path_ref)?;
+2026-01-05T06:10:48.9297810Z    [1m[94m|[0m         [1m[94m----[0m[1m[33m^^^^[0m
+2026-01-05T06:10:48.9298450Z    [1m[94m|[0m         [1m[94m|[0m
+2026-01-05T06:10:48.9299010Z    [1m[94m|[0m         [1m[94mhelp: remove this `mut`[0m
+2026-01-05T06:10:48.9299300Z 
+2026-01-05T06:10:48.9346000Z [1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+2026-01-05T06:10:48.9346480Z    [1m[94m--> [0msrc/db.rs:381:21
+2026-01-05T06:10:48.9346870Z     [1m[94m|[0m
+2026-01-05T06:10:48.9347430Z [1m[94m381[0m [1m[94m|[0m                 let mut finished = current_order.take().unwrap();
+2026-01-05T06:10:48.9347930Z     [1m[94m|[0m                     [1m[94m----[0m[1m[33m^^^^^^^^[0m
+2026-01-05T06:10:48.9348310Z     [1m[94m|[0m                     [1m[94m|[0m
+2026-01-05T06:10:48.9348790Z     [1m[94m|[0m                     [1m[94mhelp: remove this `mut`[0m
+2026-01-05T06:10:48.9349030Z 
+2026-01-05T06:10:49.1529350Z [1m[33mwarning[0m[1m: unused variable: `contact_id`[0m
+2026-01-05T06:10:49.1630970Z    [1m[94m--> [0msrc/whatsapp/client.rs:137:26
+2026-01-05T06:10:49.1732700Z     [1m[94m|[0m
+2026-01-05T06:10:49.1853210Z [1m[94m137[0m [1m[94m|[0m pub async fn get_contact(contact_id: &str) -> Result<crate::whatsapp::models::WahaContact, String> {
+2026-01-05T06:10:49.2071250Z     [1m[94m|[0m                          [1m[33m^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_contact_id`[0m
+2026-01-05T06:10:49.2311900Z     [1m[94m|[0m
+2026-01-05T06:10:49.2419610Z     [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+2026-01-05T06:10:49.2520340Z 
+2026-01-05T06:10:49.2621570Z [1m[33mwarning[0m[1m: unused variable: `client`[0m
+2026-01-05T06:10:49.2722800Z    [1m[94m--> [0msrc/whatsapp/client.rs:138:9
+2026-01-05T06:10:49.2823860Z     [1m[94m|[0m
+2026-01-05T06:10:49.2925520Z [1m[94m138[0m [1m[94m|[0m     let client = Client::new();
+2026-01-05T06:10:49.3026940Z     [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_client`[0m
+2026-01-05T06:10:49.3127860Z 
+2026-01-05T06:10:49.3228920Z [1m[33mwarning[0m[1m: unused variable: `url`[0m
+2026-01-05T06:10:49.3331170Z    [1m[94m--> [0msrc/whatsapp/client.rs:141:9
+2026-01-05T06:10:49.3432730Z     [1m[94m|[0m
+2026-01-05T06:10:49.3534650Z [1m[94m141[0m [1m[94m|[0m     let url = format!("{}/api/contacts/all", WAHA_API_URL); // Or specific endpoint if exists
+2026-01-05T06:10:49.3569640Z     [1m[94m|[0m         [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_url`[0m
+2026-01-05T06:10:49.3570130Z 
+2026-01-05T06:11:30.9045310Z [1m[33mwarning[0m: `vesta` (lib) generated 7 warnings (run `cargo fix --lib -p vesta` to apply 7 suggestions)
+2026-01-05T06:11:31.5627230Z [1m[92m    Finished[0m `release` profile [optimized] target(s) in 4m 31s
+2026-01-05T06:11:31.7797360Z        Built application at: /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/vesta
+2026-01-05T06:11:31.7825710Z     Bundling vesta.app (/Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app)
+2026-01-05T06:11:31.7946150Z     Bundling vesta_1.5.0_aarch64.dmg (/Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/vesta_1.5.0_aarch64.dmg)
+2026-01-05T06:11:31.8009800Z      Running bundle_dmg.sh
+2026-01-05T06:11:55.0239180Z     Finished 2 bundles at:
+2026-01-05T06:11:55.0240350Z         /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app
+2026-01-05T06:11:55.0241130Z         /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/vesta_1.5.0_aarch64.dmg
+2026-01-05T06:11:55.0241840Z 
+2026-01-05T06:11:55.0626520Z Looking for artifacts in:
+2026-01-05T06:11:55.0631190Z /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/vesta_1.5.0_aarch64.dmg
+2026-01-05T06:11:55.0632210Z /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app
+2026-01-05T06:11:55.0632950Z /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app.tar.gz
+2026-01-05T06:11:55.0633630Z /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app.tar.gz.sig
+2026-01-05T06:11:55.0634990Z Found artifacts:
+2026-01-05T06:11:55.0635420Z /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/dmg/vesta_1.5.0_aarch64.dmg
+2026-01-05T06:11:55.0636020Z /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app
+2026-01-05T06:11:55.0894250Z Packaging /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app directory into /Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app.tar.gz
+2026-01-05T06:11:55.0909680Z running tar [
+2026-01-05T06:11:55.0942000Z   'czf',
+2026-01-05T06:11:55.0943030Z   '/Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos/vesta.app.tar.gz',
+2026-01-05T06:11:55.0944580Z   '-C',
+2026-01-05T06:11:55.0945590Z   '/Users/runner/work/vesta/vesta/src-tauri/target/aarch64-apple-darwin/release/bundle/macos',
+2026-01-05T06:11:55.0946590Z   'vesta.app'
+2026-01-05T06:11:55.0947050Z ]
+2026-01-05T06:11:55.6089420Z Looking for a draft release with tag v1.5.1...
+2026-01-05T06:11:56.1867150Z Found draft release with tag v1.5.1 on the release list.
+2026-01-05T06:11:56.4037340Z Uploading vesta_1.5.0_aarch64.dmg...
+2026-01-05T06:11:57.7571760Z Uploading vesta_aarch64.app.tar.gz...
+2026-01-05T06:11:59.3173170Z Signature not found for the updater JSON. Skipping upload...

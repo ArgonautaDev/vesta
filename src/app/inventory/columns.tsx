@@ -24,17 +24,17 @@ interface TableMeta {
 export const columns: ColumnDef<Ingredient>[] = [
   {
     accessorKey: "name",
-    header: "Ingrediente",
+    header: "INGREDIENTE",
     enableSorting: true,
   },
   {
     accessorKey: "provider",
-    header: "Proveedor",
+    header: "PROVEEDOR",
     cell: ({ row }) => row.getValue("provider") || <span className="text-muted-foreground italic">N/A</span>
   },
   {
     accessorKey: "quantity",
-    header: "Stock (g)",
+    header: "STOCK (g)",
     cell: ({ row }) => {
       const val = row.getValue("quantity") as number
       return <div className="font-medium">{val.toLocaleString("es-VE")} g</div>
@@ -42,7 +42,7 @@ export const columns: ColumnDef<Ingredient>[] = [
   },
   {
     accessorKey: "price_per_presentation",
-    header: "Precio Presentación",
+    header: "PRECIO PRESENTACIÓN",
     cell: ({ row }) => {
       const val = row.getValue("price_per_presentation") as number
       const grams = row.original.presentation_grams
@@ -56,7 +56,7 @@ export const columns: ColumnDef<Ingredient>[] = [
   },
   {
     accessorKey: "price_per_gram",
-    header: "Costo / g",
+    header: "COSTO / g",
     cell: ({ row }) => {
       const val = row.getValue("price_per_gram") as number
       return <div className="font-mono text-xs">${val.toFixed(4)}</div>
@@ -64,7 +64,7 @@ export const columns: ColumnDef<Ingredient>[] = [
   },
   {
     accessorKey: "is_active",
-    header: "Estado",
+    header: "ESTADO",
     cell: ({ row }) => {
       const active = row.getValue("is_active")
       return (

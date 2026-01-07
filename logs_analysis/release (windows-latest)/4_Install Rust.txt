@@ -1,0 +1,148 @@
+﻿2026-01-05T06:06:38.0781645Z ##[group]Run dtolnay/rust-toolchain@stable
+2026-01-05T06:06:38.0782145Z with:
+2026-01-05T06:06:38.0782396Z   toolchain: stable
+2026-01-05T06:06:38.0782677Z ##[endgroup]
+2026-01-05T06:06:38.1024797Z ##[group]Run : parse toolchain version
+2026-01-05T06:06:38.1025146Z [36;1m: parse toolchain version[0m
+2026-01-05T06:06:38.1025387Z [36;1mif [[ -z $toolchain ]]; then[0m
+2026-01-05T06:06:38.1025832Z [36;1m  # GitHub does not enforce `required: true` inputs itself. https://github.com/actions/runner/issues/1070[0m
+2026-01-05T06:06:38.1026283Z [36;1m  echo "'toolchain' is a required input" >&2[0m
+2026-01-05T06:06:38.1026540Z [36;1m  exit 1[0m
+2026-01-05T06:06:38.1026801Z [36;1melif [[ $toolchain =~ ^stable' '[0-9]+' '(year|month|week|day)s?' 'ago$ ]]; then[0m
+2026-01-05T06:06:38.1027142Z [36;1m  if [[ Windows == macOS ]]; then[0m
+2026-01-05T06:06:38.1027556Z [36;1m    echo "toolchain=1.$((($(date -v-$(sed 's/stable \([0-9]*\) \(.\).*/\1\2/' <<< $toolchain) +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1027986Z [36;1m  else[0m
+2026-01-05T06:06:38.1028300Z [36;1m    echo "toolchain=1.$((($(date --date "${toolchain#stable }" +%s)/60/60/24-16569)/7/6))" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1028649Z [36;1m  fi[0m
+2026-01-05T06:06:38.1028890Z [36;1melif [[ $toolchain =~ ^stable' 'minus' '[0-9]+' 'releases?$ ]]; then[0m
+2026-01-05T06:06:38.1029316Z [36;1m  echo "toolchain=1.$((($(date +%s)/60/60/24-16569)/7/6-${toolchain//[^0-9]/}))" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1029685Z [36;1melif [[ $toolchain =~ ^1\.[0-9]+$ ]]; then[0m
+2026-01-05T06:06:38.1030095Z [36;1m  echo "toolchain=1.$((i=${toolchain#1.}, c=($(date +%s)/60/60/24-16569)/7/6, i+9*i*(10*i<=c)+90*i*(100*i<=c)))" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1030478Z [36;1melse[0m
+2026-01-05T06:06:38.1031152Z [36;1m  echo "toolchain=$toolchain" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1031394Z [36;1mfi[0m
+2026-01-05T06:06:38.1053191Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:38.1053571Z env:
+2026-01-05T06:06:38.1053724Z   toolchain: stable
+2026-01-05T06:06:38.1053887Z ##[endgroup]
+2026-01-05T06:06:38.1808046Z ##[group]Run : construct rustup command line
+2026-01-05T06:06:38.1808499Z [36;1m: construct rustup command line[0m
+2026-01-05T06:06:38.1809086Z [36;1mecho "targets=$(for t in ${targets//,/ }; do echo -n ' --target' $t; done)" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1809900Z [36;1mecho "components=$(for c in ${components//,/ }; do echo -n ' --component' $c; done)" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1810534Z [36;1mecho "downgrade=" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:38.1832070Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:38.1832724Z env:
+2026-01-05T06:06:38.1832988Z   targets: 
+2026-01-05T06:06:38.1833205Z   components: 
+2026-01-05T06:06:38.1833437Z ##[endgroup]
+2026-01-05T06:06:38.2735163Z ##[group]Run : set $CARGO_HOME
+2026-01-05T06:06:38.2735432Z [36;1m: set $CARGO_HOME[0m
+2026-01-05T06:06:38.2735708Z [36;1mecho CARGO_HOME=${CARGO_HOME:-"$USERPROFILE\.cargo"} >> $GITHUB_ENV[0m
+2026-01-05T06:06:38.2752008Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:38.2752364Z ##[endgroup]
+2026-01-05T06:06:38.3437350Z ##[group]Run : install rustup if needed on windows
+2026-01-05T06:06:38.3437693Z [36;1m: install rustup if needed on windows[0m
+2026-01-05T06:06:38.3437965Z [36;1mif ! command -v rustup &>/dev/null; then[0m
+2026-01-05T06:06:38.3438624Z [36;1m  curl --proto '=https' --tlsv1.2 --retry 10 --retry-connrefused --location --silent --show-error --fail https://win.rustup.rs/x86_64 --output 'D:\a\_temp\rustup-init.exe'[0m
+2026-01-05T06:06:38.3439384Z [36;1m  'D:\a\_temp\rustup-init.exe' --default-toolchain none --no-modify-path -y[0m
+2026-01-05T06:06:38.3439744Z [36;1m  echo "$CARGO_HOME\bin" >> $GITHUB_PATH[0m
+2026-01-05T06:06:38.3440178Z [36;1mfi[0m
+2026-01-05T06:06:38.3456907Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:38.3459626Z env:
+2026-01-05T06:06:38.3459811Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:38.3460035Z ##[endgroup]
+2026-01-05T06:06:38.4140852Z ##[group]Run rustup toolchain install stable --profile minimal --no-self-update
+2026-01-05T06:06:38.4141356Z [36;1mrustup toolchain install stable --profile minimal --no-self-update[0m
+2026-01-05T06:06:38.4157999Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:38.4158360Z env:
+2026-01-05T06:06:38.4158529Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:38.4158790Z   RUSTUP_PERMIT_COPY_RENAME: 1
+2026-01-05T06:06:38.4158994Z ##[endgroup]
+2026-01-05T06:06:41.4359839Z info: syncing channel updates for 'stable-x86_64-pc-windows-msvc'
+2026-01-05T06:06:42.5502622Z 
+2026-01-05T06:06:42.5939348Z   stable-x86_64-pc-windows-msvc unchanged - rustc 1.92.0 (ded5c06cf 2025-12-08)
+2026-01-05T06:06:42.6029931Z 
+2026-01-05T06:06:42.6352413Z ##[group]Run rustup default stable
+2026-01-05T06:06:42.6352838Z [36;1mrustup default stable[0m
+2026-01-05T06:06:42.6371875Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:42.6372855Z env:
+2026-01-05T06:06:42.6373120Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:42.6373496Z ##[endgroup]
+2026-01-05T06:06:42.7589368Z info: using existing install for 'stable-x86_64-pc-windows-msvc'
+2026-01-05T06:06:42.8465322Z info: default toolchain set to 'stable-x86_64-pc-windows-msvc'
+2026-01-05T06:06:42.8465828Z 
+2026-01-05T06:06:42.8895126Z   stable-x86_64-pc-windows-msvc unchanged - rustc 1.92.0 (ded5c06cf 2025-12-08)
+2026-01-05T06:06:42.8895798Z 
+2026-01-05T06:06:42.9316141Z ##[group]Run : create cachekey
+2026-01-05T06:06:42.9316545Z [36;1m: create cachekey[0m
+2026-01-05T06:06:42.9317251Z [36;1mDATE=$(rustc +stable --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')[0m
+2026-01-05T06:06:42.9318207Z [36;1mHASH=$(rustc +stable --version --verbose | sed -ne 's/^commit-hash: //p')[0m
+2026-01-05T06:06:42.9318933Z [36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT[0m
+2026-01-05T06:06:42.9341166Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:42.9342102Z env:
+2026-01-05T06:06:42.9342377Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:42.9342757Z ##[endgroup]
+2026-01-05T06:06:43.9083464Z ##[group]Run : disable incremental compilation
+2026-01-05T06:06:43.9084007Z [36;1m: disable incremental compilation[0m
+2026-01-05T06:06:43.9084764Z [36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then[0m
+2026-01-05T06:06:43.9085679Z [36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV[0m
+2026-01-05T06:06:43.9086097Z [36;1mfi[0m
+2026-01-05T06:06:43.9109858Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:43.9110447Z env:
+2026-01-05T06:06:43.9110752Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:43.9111136Z ##[endgroup]
+2026-01-05T06:06:43.9972681Z ##[group]Run : enable colors in Cargo output
+2026-01-05T06:06:43.9973190Z [36;1m: enable colors in Cargo output[0m
+2026-01-05T06:06:43.9973665Z [36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then[0m
+2026-01-05T06:06:43.9974157Z [36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV[0m
+2026-01-05T06:06:43.9974577Z [36;1mfi[0m
+2026-01-05T06:06:43.9997389Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:43.9998024Z env:
+2026-01-05T06:06:43.9998319Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:43.9998757Z   CARGO_INCREMENTAL: 0
+2026-01-05T06:06:43.9999059Z ##[endgroup]
+2026-01-05T06:06:44.0811279Z ##[group]Run : enable Cargo sparse registry
+2026-01-05T06:06:44.0811770Z [36;1m: enable Cargo sparse registry[0m
+2026-01-05T06:06:44.0812314Z [36;1m# implemented in 1.66, stabilized in 1.68, made default in 1.70[0m
+2026-01-05T06:06:44.0814379Z [36;1mif [ -z "${CARGO_REGISTRIES_CRATES_IO_PROTOCOL+set}" -o -f "D:\a\_temp"/.implicit_cargo_registries_crates_io_protocol ]; then[0m
+2026-01-05T06:06:44.0815406Z [36;1m  if rustc +stable --version --verbose | grep -q '^release: 1\.6[89]\.'; then[0m
+2026-01-05T06:06:44.0816167Z [36;1m    touch "D:\a\_temp"/.implicit_cargo_registries_crates_io_protocol || true[0m
+2026-01-05T06:06:44.0816891Z [36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=sparse >> $GITHUB_ENV[0m
+2026-01-05T06:06:44.0817631Z [36;1m  elif rustc +stable --version --verbose | grep -q '^release: 1\.6[67]\.'; then[0m
+2026-01-05T06:06:44.0818764Z [36;1m    touch "D:\a\_temp"/.implicit_cargo_registries_crates_io_protocol || true[0m
+2026-01-05T06:06:44.0819482Z [36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV[0m
+2026-01-05T06:06:44.0820001Z [36;1m  fi[0m
+2026-01-05T06:06:44.0820263Z [36;1mfi[0m
+2026-01-05T06:06:44.0842454Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:44.0843053Z env:
+2026-01-05T06:06:44.0843341Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:44.0843739Z   CARGO_INCREMENTAL: 0
+2026-01-05T06:06:44.0844047Z   CARGO_TERM_COLOR: always
+2026-01-05T06:06:44.0844353Z ##[endgroup]
+2026-01-05T06:06:44.3629573Z ##[group]Run : work around spurious network errors in curl 8.0
+2026-01-05T06:06:44.3630177Z [36;1m: work around spurious network errors in curl 8.0[0m
+2026-01-05T06:06:44.3630962Z [36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation[0m
+2026-01-05T06:06:44.3631869Z [36;1mif rustc +stable --version --verbose | grep -q '^release: 1\.7[01]\.'; then[0m
+2026-01-05T06:06:44.3632512Z [36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV[0m
+2026-01-05T06:06:44.3633175Z [36;1mfi[0m
+2026-01-05T06:06:44.3651660Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:44.3652229Z env:
+2026-01-05T06:06:44.3652503Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:44.3653183Z   CARGO_INCREMENTAL: 0
+2026-01-05T06:06:44.3653473Z   CARGO_TERM_COLOR: always
+2026-01-05T06:06:44.3653759Z ##[endgroup]
+2026-01-05T06:06:44.5480141Z ##[group]Run rustc +stable --version --verbose
+2026-01-05T06:06:44.5480731Z [36;1mrustc +stable --version --verbose[0m
+2026-01-05T06:06:44.5498866Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-01-05T06:06:44.5499217Z env:
+2026-01-05T06:06:44.5499379Z   CARGO_HOME: C:\Users\runneradmin\.cargo
+2026-01-05T06:06:44.5499611Z   CARGO_INCREMENTAL: 0
+2026-01-05T06:06:44.5500595Z   CARGO_TERM_COLOR: always
+2026-01-05T06:06:44.5500784Z ##[endgroup]
+2026-01-05T06:06:44.6671074Z rustc 1.92.0 (ded5c06cf 2025-12-08)
+2026-01-05T06:06:44.6671914Z binary: rustc
+2026-01-05T06:06:44.6672855Z commit-hash: ded5c06cf21d2b93bffd5d884aa6e96934ee4234
+2026-01-05T06:06:44.6673485Z commit-date: 2025-12-08
+2026-01-05T06:06:44.6673985Z host: x86_64-pc-windows-msvc
+2026-01-05T06:06:44.6674530Z release: 1.92.0
+2026-01-05T06:06:44.6674999Z LLVM version: 21.1.3

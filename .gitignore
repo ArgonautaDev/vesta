@@ -43,3 +43,4 @@ next-env.d.ts
 vesta.db
 vesta.db-shm
 vesta.db-wal
+masafina.db*

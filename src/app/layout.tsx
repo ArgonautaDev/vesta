@@ -1,20 +1,15 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { AppSidebar } from "@/components/app-sidebar";
 import { Toaster } from "@/shared/components/ui/sonner";
 
 import { CommandMenu } from "@/components/command-menu";
 import { GlobalEventsListener } from "@/components/global-events-listener";
+import { FloatingChat } from "@/features/whatsapp/components/FloatingChat";
 
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/shared/components/ui/sheet";
 import { Menu } from "lucide-react";
 import { Button } from "@/shared/components/ui/button";
-import { FloatingChat } from "@/features/whatsapp/components/FloatingChat";
-
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
-const sourceSerif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif" });
-const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
   title: "MasaFina - Gestor Contable",
@@ -27,21 +22,25 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`${inter.variable} ${sourceSerif.variable} ${geistMono.variable}`}>
-      <body className="font-sans antialiased bg-background text-foreground">
-        <div className="flex h-screen bg-background">
-          {/* Mobile Sidebar Trigger */}
-          <div className="lg:hidden fixed top-4 left-4 z-50">
+    <html lang="es" className="dark">
+      <body className="font-sans antialiased bg-background text-foreground min-h-screen w-full selection:bg-primary/20 selection:text-primary">
+        <div className="flex min-h-screen bg-background relative">
+          {/* Mobile Sidebar Trigger - Floating Button */}
+          <div className="lg:hidden fixed bottom-6 left-6 z-50">
             <Sheet>
                <SheetTrigger asChild>
-                 <Button variant="outline" size="icon">
-                   <Menu className="h-4 w-4" />
+                 <Button 
+                    variant="default" 
+                    size="icon" 
+                    className="h-12 w-12 rounded-full shadow-lg bg-primary hover:bg-primary/90 text-primary-foreground border-2 border-background/20"
+                 >
+                   <Menu className="h-6 w-6" />
                  </Button>
                </SheetTrigger>
-               <SheetContent side="left" className="p-0 w-64">
+               <SheetContent side="left" className="p-0 w-72 border-r border-border bg-sidebar text-sidebar-foreground">
                  <SheetTitle className="sr-only">Menú de Navegación</SheetTitle>
                  <div className="h-full">
-                    <div className="h-full flex flex-col bg-background">
+                    <div className="h-full flex flex-col bg-sidebar">
                        <AppSidebar className="flex flex-col w-full h-full border-none" />
                     </div>
                  </div>
@@ -49,13 +48,17 @@ export default function RootLayout({
             </Sheet>
           </div>
 
-          <AppSidebar />
-          <main className="flex-1 overflow-y-auto lg:ml-16 transition-all pt-16 lg:pt-0">
-            {children}
-            <Toaster />
-            <div className="fixed bottom-6 right-6 z-40">
-             <FloatingChat />
+          {/* Desktop Sidebar */}
+          <div className="hidden lg:block sticky top-0 h-screen shrink-0">
+             <AppSidebar />
+          </div>
+
+          <main className="flex-1 w-full transition-all bg-background">
+            <div className="mx-auto max-w-screen-2xl w-full">
+                {children}
             </div>
+            <Toaster />
+            <FloatingChat />
           </main>
         </div>
         <CommandMenu />

@@ -1,0 +1,9 @@
+﻿2026-01-05T06:06:30.2667640Z ##[group]Run oven-sh/setup-bun@v1
+2026-01-05T06:06:30.2667860Z with:
+2026-01-05T06:06:30.2667990Z   bun-version: latest
+2026-01-05T06:06:30.2668380Z   no-cache: false
+2026-01-05T06:06:30.2668530Z ##[endgroup]
+2026-01-05T06:06:30.3648400Z Downloading a new version of Bun: https://bun.sh/download/latest/darwin/arm64?avx2=true&profile=false
+2026-01-05T06:06:31.3441070Z [command]/usr/bin/unzip -o -q /Users/runner/work/_temp/8ba3f41f-d8f0-4c79-aca7-b36d64cac7a9
+2026-01-05T06:06:31.8313900Z [command]/Users/runner/.bun/bin/bun --revision
+2026-01-05T06:06:31.8427300Z 1.3.5+1e86cebd7

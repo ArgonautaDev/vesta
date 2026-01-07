@@ -12,12 +12,14 @@ use tauri::AppHandle;
 #[derive(Clone)]
 struct ServerState {
     db_path: PathBuf,
+    key: String,
     app_handle: AppHandle,
 }
 
-pub async fn start(db_path: PathBuf, app_handle: AppHandle) {
+pub async fn start(db_path: PathBuf, key: String, app_handle: AppHandle) {
     let state = ServerState {
         db_path,
+        key,
         app_handle,
     };
 
@@ -40,7 +42,7 @@ async fn webhook_handler(
     // Spawn bot processing in background to not block webhook response
     tokio::spawn(async move {
         tokio::spawn(async move {
-            bot::process_webhook(state.db_path, state.app_handle, payload).await;
+            bot::process_webhook(state.db_path, state.key, state.app_handle, payload).await;
         });
     });
 

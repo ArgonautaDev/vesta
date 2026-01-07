@@ -37,7 +37,7 @@ pub struct WebhookPayload {
 #[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct WebhookMessagePayload {
     pub id: String,
-    pub timestamp: i64,
+    pub timestamp: f64,
     pub from: String,
     pub to: String,
     pub body: Option<String>,
@@ -68,9 +68,13 @@ pub struct SendMessageRequest {
 #[allow(non_snake_case)]
 pub struct WahaChat {
     pub id: String,
+    #[serde(default)]
     pub name: Option<String>,
+    #[serde(default)]
     pub unreadCount: Option<i32>,
-    pub timestamp: Option<i64>,
+    #[serde(default)]
+    pub timestamp: Option<f64>,
+    #[serde(default)]
     pub lastMessage: Option<WebhookMessagePayload>,
 }
 
@@ -80,10 +84,13 @@ pub struct WahaMessage {
     pub id: String,
     pub from: String,
     pub to: String,
+    #[serde(default)]
     pub body: Option<String>,
-    pub timestamp: i64,
+    pub timestamp: f64,
     pub hasMedia: bool,
+    #[serde(default)]
     pub fromMe: Option<bool>,
+    #[serde(default)]
     pub ack: Option<i32>,
 }
 
@@ -91,7 +98,17 @@ pub struct WahaMessage {
 #[allow(non_snake_case)]
 pub struct WahaContact {
     pub id: String, // User ID (phone@c.us)
+    #[serde(default)]
     pub name: Option<String>,
+    #[serde(default)]
     pub pushname: Option<String>,
+    #[serde(default)]
     pub profilePicUrl: Option<String>,
+}
+
+#[derive(Debug, Serialize, Deserialize, Clone)]
+#[allow(non_snake_case)]
+pub struct WahaSession {
+    pub name: String,
+    pub status: String,
 }

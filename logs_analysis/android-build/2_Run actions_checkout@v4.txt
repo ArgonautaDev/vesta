@@ -1,0 +1,88 @@
+﻿2026-01-05T06:06:28.9684567Z ##[group]Run actions/checkout@v4
+2026-01-05T06:06:28.9685206Z with:
+2026-01-05T06:06:28.9685543Z   repository: ArgonautaDev/vesta
+2026-01-05T06:06:28.9686098Z   token: ***
+2026-01-05T06:06:28.9686362Z   ssh-strict: true
+2026-01-05T06:06:28.9686612Z   ssh-user: git
+2026-01-05T06:06:28.9686925Z   persist-credentials: true
+2026-01-05T06:06:28.9687183Z   clean: true
+2026-01-05T06:06:28.9687495Z   sparse-checkout-cone-mode: true
+2026-01-05T06:06:28.9687784Z   fetch-depth: 1
+2026-01-05T06:06:28.9688031Z   fetch-tags: false
+2026-01-05T06:06:28.9688247Z   show-progress: true
+2026-01-05T06:06:28.9688575Z   lfs: false
+2026-01-05T06:06:28.9688810Z   submodules: false
+2026-01-05T06:06:28.9689059Z   set-safe-directory: true
+2026-01-05T06:06:28.9689591Z ##[endgroup]
+2026-01-05T06:06:29.0766753Z Syncing repository: ArgonautaDev/vesta
+2026-01-05T06:06:29.0769385Z ##[group]Getting Git version info
+2026-01-05T06:06:29.0770226Z Working directory is '/home/runner/work/vesta/vesta'
+2026-01-05T06:06:29.0771546Z [command]/usr/bin/git version
+2026-01-05T06:06:29.0800073Z git version 2.52.0
+2026-01-05T06:06:29.0825599Z ##[endgroup]
+2026-01-05T06:06:29.0841267Z Temporarily overriding HOME='/home/runner/work/_temp/d63b576a-5128-4dbd-924a-eac308ad653e' before making global git config changes
+2026-01-05T06:06:29.0842987Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-05T06:06:29.0857344Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/vesta/vesta
+2026-01-05T06:06:29.0895671Z Deleting the contents of '/home/runner/work/vesta/vesta'
+2026-01-05T06:06:29.0900110Z ##[group]Initializing the repository
+2026-01-05T06:06:29.0905363Z [command]/usr/bin/git init /home/runner/work/vesta/vesta
+2026-01-05T06:06:29.1030032Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-01-05T06:06:29.1031641Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-01-05T06:06:29.1032640Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-01-05T06:06:29.1033374Z hint: call:
+2026-01-05T06:06:29.1033668Z hint:
+2026-01-05T06:06:29.1034067Z hint: 	git config --global init.defaultBranch <name>
+2026-01-05T06:06:29.1034435Z hint:
+2026-01-05T06:06:29.1034746Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-01-05T06:06:29.1035248Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-01-05T06:06:29.1035650Z hint:
+2026-01-05T06:06:29.1036047Z hint: 	git branch -m <name>
+2026-01-05T06:06:29.1036432Z hint:
+2026-01-05T06:06:29.1037058Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-01-05T06:06:29.1037959Z Initialized empty Git repository in /home/runner/work/vesta/vesta/.git/
+2026-01-05T06:06:29.1045218Z [command]/usr/bin/git remote add origin https://github.com/ArgonautaDev/vesta
+2026-01-05T06:06:29.1085063Z ##[endgroup]
+2026-01-05T06:06:29.1085892Z ##[group]Disabling automatic garbage collection
+2026-01-05T06:06:29.1091667Z [command]/usr/bin/git config --local gc.auto 0
+2026-01-05T06:06:29.1117615Z ##[endgroup]
+2026-01-05T06:06:29.1118394Z ##[group]Setting up auth
+2026-01-05T06:06:29.1125806Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-05T06:06:29.1153883Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-05T06:06:29.1478023Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-05T06:06:29.1504689Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-05T06:06:29.1683310Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-05T06:06:29.1711632Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-05T06:06:29.1907414Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-01-05T06:06:29.1938394Z ##[endgroup]
+2026-01-05T06:06:29.1938982Z ##[group]Fetching the repository
+2026-01-05T06:06:29.1946706Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +82204812d3d57ad1299c075d1c30cd293685fb85:refs/tags/v1.5.1
+2026-01-05T06:06:29.9872126Z From https://github.com/ArgonautaDev/vesta
+2026-01-05T06:06:29.9874062Z  * [new ref]         82204812d3d57ad1299c075d1c30cd293685fb85 -> v1.5.1
+2026-01-05T06:06:29.9904440Z ##[endgroup]
+2026-01-05T06:06:29.9905331Z ##[group]Determining the checkout info
+2026-01-05T06:06:29.9906257Z ##[endgroup]
+2026-01-05T06:06:29.9912027Z [command]/usr/bin/git sparse-checkout disable
+2026-01-05T06:06:29.9962373Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-01-05T06:06:29.9990383Z ##[group]Checking out the ref
+2026-01-05T06:06:29.9995341Z [command]/usr/bin/git checkout --progress --force refs/tags/v1.5.1
+2026-01-05T06:06:30.0169990Z Note: switching to 'refs/tags/v1.5.1'.
+2026-01-05T06:06:30.0171445Z 
+2026-01-05T06:06:30.0172629Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-01-05T06:06:30.0173525Z changes and commit them, and you can discard any commits you make in this
+2026-01-05T06:06:30.0174265Z state without impacting any branches by switching back to a branch.
+2026-01-05T06:06:30.0174838Z 
+2026-01-05T06:06:30.0175768Z If you want to create a new branch to retain commits you create, you may
+2026-01-05T06:06:30.0176442Z do so (now or later) by using -c with the switch command. Example:
+2026-01-05T06:06:30.0176837Z 
+2026-01-05T06:06:30.0177059Z   git switch -c <new-branch-name>
+2026-01-05T06:06:30.0177455Z 
+2026-01-05T06:06:30.0177653Z Or undo this operation with:
+2026-01-05T06:06:30.0177921Z 
+2026-01-05T06:06:30.0178155Z   git switch -
+2026-01-05T06:06:30.0178415Z 
+2026-01-05T06:06:30.0178813Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-01-05T06:06:30.0179382Z 
+2026-01-05T06:06:30.0179745Z HEAD is now at 8220481 fix: rename invalid dir and fix android build command
+2026-01-05T06:06:30.0181691Z ##[endgroup]
+2026-01-05T06:06:30.0214373Z [command]/usr/bin/git log -1 --format=%H
+2026-01-05T06:06:30.0233935Z 82204812d3d57ad1299c075d1c30cd293685fb85

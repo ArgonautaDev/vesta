@@ -10,6 +10,7 @@ export interface Ingredient {
   min_stock?: number;
   category: 'Ingredient' | 'Supply';
   perishable_cap?: number | null;
+  unit?: string;
 }
 
 export type IngredientFormData = {

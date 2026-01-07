@@ -3,9 +3,15 @@ use rusqlite::{Connection, Result};
 use std::fs;
 use std::path::Path;
 
+pub fn open_connection<P: AsRef<Path>>(path: P, key: &str) -> Result<Connection> {
+    let conn = Connection::open(path)?;
+    conn.pragma_update(None, "key", key)?;
+    Ok(conn)
+}
+
 pub fn init_db<P: AsRef<Path>>(path: P, key: &str) -> Result<Connection> {
     let path_ref = path.as_ref();
-    let mut conn = Connection::open(path_ref)?;
+    let conn = Connection::open(path_ref)?;
 
     // Attempt to set key
     // Note: pragma_update might return Ok even if key is wrong, until we read something.
@@ -28,7 +34,7 @@ pub fn init_db<P: AsRef<Path>>(path: P, key: &str) -> Result<Connection> {
     drop(conn);
 
     // Try opening without key check
-    let mut conn = Connection::open(path_ref)?;
+    let conn = Connection::open(path_ref)?;
     // perform check checks to see if it is unencrypted
     let count_plain: Result<i32> =
         conn.query_row("SELECT count(*) FROM sqlite_master", [], |row| row.get(0));
@@ -57,7 +63,8 @@ pub fn init_db<P: AsRef<Path>>(path: P, key: &str) -> Result<Connection> {
         conn.execute(&attach_sql, [])?;
 
         // Export
-        conn.execute("SELECT sqlcipher_export('encrypted');", [])?;
+        // Export
+        let _ = conn.query_row("SELECT sqlcipher_export('encrypted');", [], |_| Ok(()));
 
         // Detach
         conn.execute("DETACH DATABASE encrypted;", [])?;
@@ -378,7 +385,7 @@ pub fn get_orders(conn: &Connection, from_date: &str, to_date: &str) -> Result<V
         if let Some(ref mut ord) = current_order {
             if ord.id != order_data.id {
                 // Return finished order
-                let mut finished = current_order.take().unwrap();
+                let finished = current_order.take().unwrap();
                 // Ensure items is Some even if empty? Struct says Option<Vec>.
                 // If None, it means no items.
                 // But my logic below initializes it to Some(Vec) if item exists.

@@ -12,7 +12,8 @@ import {
   ClipboardList, 
   Settings,
   DollarSign,
-  LogOut
+  LogOut,
+  MessageSquare
 } from "lucide-react"
 
 const navigation = [
@@ -21,6 +22,7 @@ const navigation = [
   { name: "Productos y Recetas", href: "/costing", icon: ShoppingBag },
   { name: "Clientes", href: "/clients", icon: Users },
   { name: "Pedidos", href: "/orders", icon: ClipboardList },
+  { name: "Mensajes", href: "/messages", icon: MessageSquare },
   { name: "Cierre de Caja", href: "/cierre", icon: DollarSign },
   { name: "Configuración", href: "/settings", icon: Settings },
 ]
@@ -33,10 +35,10 @@ export function AppSidebar({ className }: AppSidebarProps) {
   const pathname = usePathname()
 
   return (
-    <aside className={cn("hidden lg:flex flex-col w-16 bg-[#09090b] border-r border-white/5 shrink-0 z-30 transition-all duration-300 fixed inset-y-0 left-0", className)}>
-      <div className="h-16 flex items-center justify-center border-b border-white/5">
-        <div className="h-8 w-8 bg-[#10b981] rounded-lg flex items-center justify-center">
-          <span className="text-white font-black text-sm italic">V</span>
+    <aside className={cn("hidden lg:flex flex-col w-20 bg-background border-r border-white/5 shrink-0 z-30 transition-all duration-300", className)}>
+      <div className="h-20 flex items-center justify-center border-b border-white/5">
+        <div className="h-10 w-10 bg-primary/20 rounded-xl flex items-center justify-center border border-primary/20">
+          <span className="text-primary font-black text-lg italic">V</span>
         </div>
       </div>
 
@@ -48,18 +50,18 @@ export function AppSidebar({ className }: AppSidebarProps) {
                 <Link
                   href={item.href}
                   className={cn(
-                    "group h-10 w-10 flex items-center justify-center rounded-xl transition-all",
+                    "group h-12 w-12 flex items-center justify-center rounded-xl transition-all",
                     pathname === item.href
-                      ? "bg-[#10b981]/10 text-[#10b981]"
-                      : "text-zinc-600 hover:text-white hover:bg-white/5",
+                      ? "bg-primary/20 text-primary shadow-[0_0_15px_rgba(237,117,8,0.3)]"
+                      : "text-zinc-500 hover:text-foreground hover:bg-white/5",
                   )}
                 >
-                  <item.icon className="h-5 w-5" />
+                  <item.icon className="h-6 w-6" />
                 </Link>
               </TooltipTrigger>
               <TooltipContent
                 side="right"
-                className="bg-[#10b981] text-white border-none font-black text-[10px] uppercase tracking-widest"
+                className="bg-primary text-primary-foreground border-none font-bold text-xs uppercase tracking-widest"
               >
                 {item.name}
               </TooltipContent>
@@ -68,17 +70,17 @@ export function AppSidebar({ className }: AppSidebarProps) {
         </div>
       </TooltipProvider>
 
-      <div className="p-4 border-t border-white/5">
+      <div className="p-4 border-t border-white/5 flex justify-center">
         <TooltipProvider delayDuration={0}>
           <Tooltip>
             <TooltipTrigger asChild>
-              <button className="h-10 w-10 flex items-center justify-center text-zinc-600 hover:text-red-400/80 transition-all">
-                <LogOut className="h-5 w-5" />
+              <button className="h-12 w-12 flex items-center justify-center text-zinc-500 hover:text-red-400 hover:bg-red-500/10 rounded-xl transition-all">
+                <LogOut className="h-6 w-6" />
               </button>
             </TooltipTrigger>
             <TooltipContent
               side="right"
-              className="bg-red-500 text-white border-none font-black text-[10px] uppercase tracking-widest"
+              className="bg-destructive text-destructive-foreground border-none font-bold text-xs uppercase tracking-widest"
             >
               Salir
             </TooltipContent>

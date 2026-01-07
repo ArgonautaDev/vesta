@@ -1,0 +1,83 @@
+﻿2026-01-05T06:07:05.1354360Z ##[group]Run bun install
+2026-01-05T06:07:05.1354602Z [36;1mbun install[0m
+2026-01-05T06:07:05.1374143Z shell: /usr/bin/bash -e {0}
+2026-01-05T06:07:05.1374376Z env:
+2026-01-05T06:07:05.1374619Z   JAVA_HOME: /opt/hostedtoolcache/Java_Zulu_jdk/17.0.17-10/x64
+2026-01-05T06:07:05.1374988Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Zulu_jdk/17.0.17-10/x64
+2026-01-05T06:07:05.1375298Z   ANDROID_HOME: /usr/local/lib/android/sdk
+2026-01-05T06:07:05.1375550Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+2026-01-05T06:07:05.1375804Z   CARGO_HOME: /home/runner/.cargo
+2026-01-05T06:07:05.1376033Z   CARGO_INCREMENTAL: 0
+2026-01-05T06:07:05.1376228Z   CARGO_TERM_COLOR: always
+2026-01-05T06:07:05.1376421Z ##[endgroup]
+2026-01-05T06:07:05.1437160Z bun install v1.3.5 (1e86cebd)
+2026-01-05T06:07:07.4660706Z 
+2026-01-05T06:07:07.4661268Z + @tailwindcss/postcss@4.1.18
+2026-01-05T06:07:07.4661751Z + @tauri-apps/cli@2.9.6
+2026-01-05T06:07:07.4662148Z + @types/better-sqlite3@7.6.13
+2026-01-05T06:07:07.4662538Z + @types/node@20.19.27
+2026-01-05T06:07:07.4662873Z + @types/react@19.2.7
+2026-01-05T06:07:07.4663219Z + @types/react-dom@19.2.3
+2026-01-05T06:07:07.4663599Z + bun-types@1.3.5
+2026-01-05T06:07:07.4663911Z + eslint@9.39.2
+2026-01-05T06:07:07.4664163Z + eslint-config-next@16.1.1
+2026-01-05T06:07:07.4664404Z + tailwindcss@4.1.18
+2026-01-05T06:07:07.4664614Z + tw-animate-css@1.4.0
+2026-01-05T06:07:07.4664816Z + typescript@5.9.3
+2026-01-05T06:07:07.4665029Z + @dnd-kit/core@6.3.1
+2026-01-05T06:07:07.4665239Z + @dnd-kit/sortable@10.0.0
+2026-01-05T06:07:07.4665475Z + @dnd-kit/utilities@3.2.2
+2026-01-05T06:07:07.4665712Z + @hookform/resolvers@5.2.2
+2026-01-05T06:07:07.4665962Z + @radix-ui/react-accordion@1.2.12
+2026-01-05T06:07:07.4666239Z + @radix-ui/react-alert-dialog@1.1.15
+2026-01-05T06:07:07.4666501Z + @radix-ui/react-avatar@1.1.11
+2026-01-05T06:07:07.4666764Z + @radix-ui/react-checkbox@1.3.3
+2026-01-05T06:07:07.4667028Z + @radix-ui/react-collapsible@1.1.12
+2026-01-05T06:07:07.4667314Z + @radix-ui/react-context-menu@2.2.16
+2026-01-05T06:07:07.4667579Z + @radix-ui/react-dialog@1.1.15
+2026-01-05T06:07:07.4667844Z + @radix-ui/react-dropdown-menu@2.1.16
+2026-01-05T06:07:07.4668119Z + @radix-ui/react-hover-card@1.1.15
+2026-01-05T06:07:07.4668373Z + @radix-ui/react-label@2.1.8
+2026-01-05T06:07:07.4668632Z + @radix-ui/react-menubar@1.1.16
+2026-01-05T06:07:07.4668900Z + @radix-ui/react-navigation-menu@1.2.14
+2026-01-05T06:07:07.4669179Z + @radix-ui/react-popover@1.1.15
+2026-01-05T06:07:07.4669425Z + @radix-ui/react-progress@1.1.8
+2026-01-05T06:07:07.4669691Z + @radix-ui/react-radio-group@1.3.8
+2026-01-05T06:07:07.4670008Z + @radix-ui/react-scroll-area@1.2.10
+2026-01-05T06:07:07.4670265Z + @radix-ui/react-select@2.2.6
+2026-01-05T06:07:07.4670523Z + @radix-ui/react-separator@1.1.8
+2026-01-05T06:07:07.4671066Z + @radix-ui/react-slider@1.3.6
+2026-01-05T06:07:07.4671377Z + @radix-ui/react-slot@1.2.4
+2026-01-05T06:07:07.4671627Z + @radix-ui/react-switch@1.2.6
+2026-01-05T06:07:07.4671868Z + @radix-ui/react-tabs@1.1.13
+2026-01-05T06:07:07.4672135Z + @radix-ui/react-toggle@1.1.10
+2026-01-05T06:07:07.4672392Z + @radix-ui/react-toggle-group@1.1.11
+2026-01-05T06:07:07.4672671Z + @radix-ui/react-tooltip@1.2.8
+2026-01-05T06:07:07.4672916Z + @tanstack/react-table@8.21.3
+2026-01-05T06:07:07.4673175Z + @tanstack/react-virtual@3.13.16
+2026-01-05T06:07:07.4673414Z + @tauri-apps/api@2.9.1
+2026-01-05T06:07:07.4673663Z + @tauri-apps/plugin-dialog@2.4.2
+2026-01-05T06:07:07.4673925Z + @tauri-apps/plugin-shell@2.3.3
+2026-01-05T06:07:07.4674155Z + better-sqlite3@12.5.0
+2026-01-05T06:07:07.4674392Z + class-variance-authority@0.7.1
+2026-01-05T06:07:07.4674888Z + clsx@2.1.1
+2026-01-05T06:07:07.4675070Z + cmdk@1.1.1
+2026-01-05T06:07:07.4675247Z + date-fns@4.1.0
+2026-01-05T06:07:07.4675475Z + embla-carousel-react@8.6.0
+2026-01-05T06:07:07.4675717Z + input-otp@1.4.2
+2026-01-05T06:07:07.4675925Z + lucide-react@0.562.0
+2026-01-05T06:07:07.4676125Z + next@16.1.1
+2026-01-05T06:07:07.4676313Z + next-themes@0.4.6
+2026-01-05T06:07:07.4676504Z + react@19.2.3
+2026-01-05T06:07:07.4676845Z + react-day-picker@9.13.0
+2026-01-05T06:07:07.4677070Z + react-dom@19.2.3
+2026-01-05T06:07:07.4677269Z + react-hook-form@7.69.0
+2026-01-05T06:07:07.4677506Z + react-hotkeys-hook@5.2.1
+2026-01-05T06:07:07.4677724Z + recharts@3.6.0
+2026-01-05T06:07:07.4677896Z + sonner@2.0.7
+2026-01-05T06:07:07.4678094Z + tailwind-merge@3.4.0
+2026-01-05T06:07:07.4678312Z + tailwindcss-animate@1.0.7
+2026-01-05T06:07:07.4678517Z + vaul@1.1.2
+2026-01-05T06:07:07.4678676Z + zod@4.2.1
+2026-01-05T06:07:07.4678785Z 
+2026-01-05T06:07:07.4678900Z 532 packages installed [2.32s]

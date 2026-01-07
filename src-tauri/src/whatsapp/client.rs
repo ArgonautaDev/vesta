@@ -134,11 +134,13 @@ pub async fn get_messages(
     }
 }
 
-pub async fn get_contact(contact_id: &str) -> Result<crate::whatsapp::models::WahaContact, String> {
-    let client = Client::new();
+pub async fn get_contact(
+    _contact_id: &str,
+) -> Result<crate::whatsapp::models::WahaContact, String> {
+    let _client = Client::new();
     // WaHa 'contacts' endpoint or 'contact' - check docs usually /api/contacts?contactId=...
     // Assuming /api/contacts?contactId=... based on common Waha usage
-    let url = format!("{}/api/contacts/all", WAHA_API_URL); // Or specific endpoint if exists
+    let _url = format!("{}/api/contacts/all", WAHA_API_URL); // Or specific endpoint if exists
 
     // Actually WaHa typically has /api/contacts/{contactId} or similar?
     // Let's assume standard WaHa behavior: /api/contacts/check-exists?phone=... or just assume profile pic
@@ -175,6 +177,56 @@ pub async fn get_profile_pic(contact_id: &str) -> Result<String, String> {
         Ok(data.url.unwrap_or_default())
     } else {
         // If 404 or other, just return empty string safely
+        Ok("".to_string())
+    }
+}
+
+pub async fn get_sessions() -> Result<Vec<crate::whatsapp::models::WahaSession>, String> {
+    let client = Client::new();
+    let url = format!("{}/api/sessions", WAHA_API_URL);
+
+    let res = client
+        .get(&url)
+        .header("X-Api-Key", "argonauta")
+        .send()
+        .await
+        .map_err(|e| format!("Network error: {}", e))?;
+
+    if res.status().is_success() {
+        let sessions = res
+            .json::<Vec<crate::whatsapp::models::WahaSession>>()
+            .await
+            .map_err(|e| format!("Parse error: {}", e))?;
+        Ok(sessions)
+    } else {
+        Err(format!("WaHa API Error (getSessions): {}", res.status()))
+    }
+}
+
+pub async fn get_screenshot() -> Result<String, String> {
+    let client = Client::new();
+    let url = format!("{}/api/screenshot", WAHA_API_URL);
+
+    // This endpoint returns an IMAGE BUFFER (png) or 404
+    let res = client
+        .get(&url)
+        .header("X-Api-Key", "argonauta")
+        .query(&[("session", "default")])
+        .send()
+        .await
+        .map_err(|e| format!("Network error: {}", e))?;
+
+    if res.status().is_success() {
+        let bytes = res
+            .bytes()
+            .await
+            .map_err(|e| format!("Bytes error: {}", e))?;
+        // Convert to Base64
+        use base64::prelude::*;
+        let b64 = BASE64_STANDARD.encode(&bytes);
+        Ok(format!("data:image/png;base64,{}", b64))
+    } else {
+        // 404 likely means "Not Scanning" or "Connected"
         Ok("".to_string())
     }
 }

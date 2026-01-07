@@ -1,0 +1,17 @@
+﻿2026-01-05T06:07:07.4911647Z ##[group]Run bun tauri android init --ci
+2026-01-05T06:07:07.4912133Z [36;1mbun tauri android init --ci[0m
+2026-01-05T06:07:07.4940356Z shell: /usr/bin/bash -e {0}
+2026-01-05T06:07:07.4940947Z env:
+2026-01-05T06:07:07.4941360Z   JAVA_HOME: /opt/hostedtoolcache/Java_Zulu_jdk/17.0.17-10/x64
+2026-01-05T06:07:07.4941975Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Zulu_jdk/17.0.17-10/x64
+2026-01-05T06:07:07.4942431Z   ANDROID_HOME: /usr/local/lib/android/sdk
+2026-01-05T06:07:07.4942850Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+2026-01-05T06:07:07.4943271Z   CARGO_HOME: /home/runner/.cargo
+2026-01-05T06:07:07.4943652Z   CARGO_INCREMENTAL: 0
+2026-01-05T06:07:07.4943960Z   CARGO_TERM_COLOR: always
+2026-01-05T06:07:07.4944315Z ##[endgroup]
+2026-01-05T06:07:07.7227229Z         Info Using installed NDK: /usr/local/lib/android/sdk/ndk/29.0.14206865
+2026-01-05T06:07:07.8237642Z Generating Android Studio project...
+2026-01-05T06:07:07.8239153Z         Info "/home/runner/work/vesta/vesta/src-tauri" relative to "/home/runner/work/vesta/vesta/src-tauri/gen/android/vesta" is "../../../"
+2026-01-05T06:07:07.8266024Z victory: Project generated successfully!
+2026-01-05T06:07:07.8266761Z     Make cool apps! 🌻 🐕 🎉

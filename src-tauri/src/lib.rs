@@ -18,6 +18,7 @@ pub struct AppState {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .plugin(tauri_plugin_shell::init())
         .plugin(tauri_plugin_dialog::init())
         .setup(|app| {
             if cfg!(debug_assertions) {
@@ -55,38 +56,35 @@ pub fn run() {
 
             // Auto-start WaHa Container
             // Attempt to start the 'waha-plus' container if it exists.
-            std::thread::spawn(|| {
-                let status = std::process::Command::new("docker")
-                    .args(["start", "waha-plus"])
-                    .output();
+            // Start Waha Sidecar
+            use tauri_plugin_shell::ShellExt;
+            let sidecar = app
+                .shell()
+                .sidecar("waha-sidecar")
+                .map_err(|e| e.to_string())?
+                .args(&[app_dir.to_str().expect("invalid app dir")]);
+            let (mut _rx, _child) = sidecar.spawn().map_err(|e| e.to_string())?;
 
-                match status {
-                    Ok(output) => {
-                        if output.status.success() {
-                            log::info!("✅ WaHa Container started successfully.");
-                        } else {
-                            let stderr = String::from_utf8_lossy(&output.stderr);
-                            log::warn!("⚠️ Failed to start WaHa: {}", stderr);
-                        }
-                    }
-                    Err(e) => {
-                        log::error!("❌ Could not execute docker command: {}", e);
-                    }
-                }
-            });
+            // Auto-start WaHa Container (REMOVED - Using Sidecar)
 
             // Start WhatsApp Bot Server (Sidecar)
             // Use Tauri's Async Runtime to avoid blocking main thread
             let db_path_for_bot = db_path.clone();
             let app_handle_for_bot = app_handle.clone();
+            let key_for_bot = key.clone();
             tauri::async_runtime::spawn(async move {
-                whatsapp::server::start(db_path_for_bot, app_handle_for_bot).await;
+                whatsapp::server::start(db_path_for_bot, key_for_bot, app_handle_for_bot).await;
             });
 
             // Start Survey Scheduler
             let db_path_for_scheduler = db_path.clone();
+            let key_for_scheduler = key.clone();
             tauri::async_runtime::spawn(async move {
-                whatsapp::scheduler::start_survey_scheduler(db_path_for_scheduler).await;
+                whatsapp::scheduler::start_survey_scheduler(
+                    db_path_for_scheduler,
+                    key_for_scheduler,
+                )
+                .await;
             });
 
             // Start Waha Polling Monitor
@@ -149,8 +147,9 @@ pub fn run() {
             crate::whatsapp::commands::waha_get_chats,
             crate::whatsapp::commands::waha_get_messages,
             crate::whatsapp::commands::waha_send_message,
-            crate::whatsapp::commands::waha_send_message,
             crate::whatsapp::commands::waha_get_profile_pic,
+            crate::whatsapp::commands::waha_get_sessions,
+            crate::whatsapp::commands::waha_get_screenshot,
             // Security
             crate::security::get_db_key,
             // Bench

@@ -1,23 +1,23 @@
 use crate::whatsapp::client;
-use rusqlite::{params, Connection};
+use rusqlite::params;
 use std::path::PathBuf;
 use std::time::Duration;
 use tokio::time;
 
-pub async fn start_survey_scheduler(db_path: PathBuf) {
+pub async fn start_survey_scheduler(db_path: PathBuf, key: String) {
     log::info!("⏳ Starting Satisfaction Survey Scheduler...");
     tokio::spawn(async move {
         let mut interval = time::interval(Duration::from_secs(600));
         loop {
             interval.tick().await;
-            if let Err(e) = check_and_send_surveys(&db_path).await {
+            if let Err(e) = check_and_send_surveys(&db_path, &key).await {
                 log::error!("❌ Survey Scheduler Error: {}", e);
             }
         }
     });
 }
 
-async fn check_and_send_surveys(db_path: &PathBuf) -> Result<(), String> {
+async fn check_and_send_surveys(db_path: &PathBuf, key: &str) -> Result<(), String> {
     struct EligibleOrder {
         id: i64,
         phone: String,
@@ -26,7 +26,7 @@ async fn check_and_send_surveys(db_path: &PathBuf) -> Result<(), String> {
 
     // 1. Fetch Orders (Scoped Connection)
     let orders_to_process = {
-        let conn = Connection::open(db_path).map_err(|e| e.to_string())?;
+        let conn = crate::db::open_connection(db_path, key).map_err(|e| e.to_string())?;
         let mut stmt = conn
             .prepare(
                 "SELECT o.id, c.contact_info, c.name 
@@ -77,7 +77,7 @@ async fn check_and_send_surveys(db_path: &PathBuf) -> Result<(), String> {
         }
 
         // Reopen connection locally just for the update (Sync operation)
-        if let Ok(conn) = Connection::open(db_path) {
+        if let Ok(conn) = crate::db::open_connection(db_path, key) {
             // Mark Sent
             let _ = conn.execute(
                 "UPDATE orders SET survey_sent = 1 WHERE id = ?",

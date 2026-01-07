@@ -1,0 +1,9 @@
+﻿2026-01-05T06:06:30.3473032Z ##[group]Run oven-sh/setup-bun@v1
+2026-01-05T06:06:30.3473433Z with:
+2026-01-05T06:06:30.3473608Z   bun-version: latest
+2026-01-05T06:06:30.3473793Z   no-cache: false
+2026-01-05T06:06:30.3473963Z ##[endgroup]
+2026-01-05T06:06:30.5201404Z Downloading a new version of Bun: https://bun.sh/download/latest/win32/x64?avx2=true&profile=false
+2026-01-05T06:06:31.3521309Z [command]"C:\Program Files\PowerShell\7\pwsh.exe" -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Unrestricted -Command "$ErrorActionPreference = 'Stop' ; try { Add-Type -AssemblyName System.IO.Compression.ZipFile } catch { } ; try { [System.IO.Compression.ZipFile]::ExtractToDirectory('D:\a\_temp\769c7371-ce46-40ba-b76e-783eb3c076e1', 'D:\a\_temp\a10046d8-8701-4579-942a-467d11e6e351', $true) } catch { if (($_.Exception.GetType().FullName -eq 'System.Management.Automation.MethodException') -or ($_.Exception.GetType().FullName -eq 'System.Management.Automation.RuntimeException') ){ Expand-Archive -LiteralPath 'D:\a\_temp\769c7371-ce46-40ba-b76e-783eb3c076e1' -DestinationPath 'D:\a\_temp\a10046d8-8701-4579-942a-467d11e6e351' -Force } else { throw $_ } } ;"
+2026-01-05T06:06:37.4173250Z [command]C:\Users\runneradmin\.bun\bin\bun.exe --revision
+2026-01-05T06:06:38.0262807Z 1.3.5+1e86cebd7

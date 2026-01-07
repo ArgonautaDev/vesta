@@ -25,8 +25,21 @@ export interface WahaContact {
 
 export const wahaClient = {
   getSessions: async (): Promise<WahaSession[]> => {
-    // Return mock since we manage it in Rust now
-    return [{ name: "default", status: "WORKING" }]
+    try {
+        return await invoke("waha_get_sessions")
+    } catch (error) {
+        console.error("Error invoking get_sessions:", error)
+        return []
+    }
+  },
+
+  getScreenshot: async (): Promise<string | null> => {
+     try {
+         const data = await invoke<string>("waha_get_screenshot")
+         return data || null
+     } catch (error) {
+         return null
+     }
   },
 
   getChats: async (): Promise<any[]> => {

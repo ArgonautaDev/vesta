@@ -15,6 +15,7 @@ export interface Order {
   delivery_window?: string;
   rush_fee_usd?: number;
   items?: OrderItem[];
+  order_type?: string;
 }
 
 export interface OrderItem {

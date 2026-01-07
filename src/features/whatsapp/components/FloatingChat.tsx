@@ -266,7 +266,7 @@ export function FloatingChat() {
                     {/* Using a helper div for ref */}
                   <div className="space-y-4" ref={scrollRef}>
                     {messages.map((msg) => (
-                      <div key={msg.id} className={cn("flex gap-2", msg.fromMe ? "justify-end" : "justify-start")}>
+                      <div key={msg.id} className={cn("flex gap-2 animate-in fade-in slide-in-from-bottom-2 duration-300", msg.fromMe ? "justify-end" : "justify-start")}>
                         {!msg.fromMe && (
                           <Avatar className="h-7 w-7 shrink-0">
                             <AvatarImage src={activeChat?.avatar} />

@@ -1,0 +1,33 @@
+﻿2026-01-05T06:06:31.7489260Z ##[group]Run actions/setup-java@v4
+2026-01-05T06:06:31.7489573Z with:
+2026-01-05T06:06:31.7489807Z   distribution: zulu
+2026-01-05T06:06:31.7490094Z   java-version: 17
+2026-01-05T06:06:31.7490372Z   java-package: jdk
+2026-01-05T06:06:31.7490599Z   check-latest: false
+2026-01-05T06:06:31.7491086Z   server-id: github
+2026-01-05T06:06:31.7491327Z   server-username: GITHUB_ACTOR
+2026-01-05T06:06:31.7491631Z   server-password: GITHUB_TOKEN
+2026-01-05T06:06:31.7491960Z   overwrite-settings: true
+2026-01-05T06:06:31.7492220Z   job-status: success
+2026-01-05T06:06:31.7492693Z   token: ***
+2026-01-05T06:06:31.7493137Z ##[endgroup]
+2026-01-05T06:06:31.9405133Z ##[group]Installed distributions
+2026-01-05T06:06:31.9434093Z Trying to resolve the latest version from remote
+2026-01-05T06:06:32.0763828Z Resolved latest version as 17.0.17+10
+2026-01-05T06:06:32.0764439Z Trying to download...
+2026-01-05T06:06:32.0765452Z Downloading Java 17.0.17+10 (Zulu) from https://cdn.azul.com/zulu/bin/zulu17.62.19-ca-crac-jdk17.0.17-linux_x64.tar.gz ...
+2026-01-05T06:06:34.1388409Z Extracting Java archive...
+2026-01-05T06:06:34.1490042Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/fcc87804-3a79-4e59-8fa3-49fd21749faa -f /home/runner/work/_temp/7b77fe32-6c96-453c-8892-c6094765f0b0
+2026-01-05T06:06:36.7766439Z Java 17.0.17+10 was downloaded
+2026-01-05T06:06:36.7767013Z Setting Java 17.0.17+10 as the default
+2026-01-05T06:06:36.7778101Z Creating toolchains.xml for JDK version 17 from zulu
+2026-01-05T06:06:36.7849995Z Writing to /home/runner/.m2/toolchains.xml
+2026-01-05T06:06:36.7852207Z 
+2026-01-05T06:06:36.7853091Z Java configuration:
+2026-01-05T06:06:36.7853513Z   Distribution: zulu
+2026-01-05T06:06:36.7854068Z   Version: 17.0.17+10
+2026-01-05T06:06:36.7854557Z   Path: /opt/hostedtoolcache/Java_Zulu_jdk/17.0.17-10/x64
+2026-01-05T06:06:36.7855030Z 
+2026-01-05T06:06:36.7855769Z ##[endgroup]
+2026-01-05T06:06:36.7985939Z Creating settings.xml with server-id: github
+2026-01-05T06:06:36.7986348Z Writing to /home/runner/.m2/settings.xml
